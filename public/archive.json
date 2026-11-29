@@ -1,6 +1,77 @@
 {
- "updated": "2026-11-28T21:44:07.287460-06:00",
+ "updated": "2026-11-29T07:20:09.154462-06:00",
  "items": [
+  {
+   "type": "article",
+   "title": "Dorothy J. Harrington - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcmNQVmFlbG5vMF9aRkh6WGpOUDQ5ZWRYRS1qbjZaZVNBZk82Wmp4MC0xSWNwYktZVW4zcjFsOTNiQmpzZkd4cHFEZ3JlZmJaWWJmLVZ2QVozbk9WLTI0TXkwOGYwNFZSNHJnbTJwQVAtTnZSYk14Z1dCSi1MUEYyOGhJX3pVU3VnR3JadA?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1795932435.0,
+   "first_seen": 1795958409.154462,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcmNQVmFlbG5vMF9aRkh6WGpOUDQ5ZWRYRS1qbjZaZVNBZk82Wmp4MC0xSWNwYktZVW4zcjFsOTNiQmpzZkd4cHFEZ3JlZmJaWWJmLVZ2QVozbk9WLTI0TXkwOGYwNFZSNHJnbTJwQVAtTnZSYk14Z1dCSi1MUEYyOGhJX3pVU3VnR3JadA?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "dorothyjharringtonthearkansasdemocratgazette"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Early voting for runoff elections in Pulaski County, elsewhere in Arkansas nears end - Northwest Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVBENkkxeF9vWmxCazlpYjFPZTdWYmRFMWRjdXNiRUVwQkNzeVAtTTBHbS1ubjJxcUxDdHZ1dk5oMFozaHlha3doT05ETXlyY0VINFUwSXp0OG9GOGFzaTJ2V0dNVTNmTEZxVUNBUG1jQ3FuVnpPM3YwbVhyS09DNTVDdXgwQ1BMeTZWRnBGVkloZWlIM2c?oc=5",
+   "source": "Northwest Arkansas Democrat-Gazette",
+   "published": 1795922400.0,
+   "first_seen": 1795958409.154462,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVBENkkxeF9vWmxCazlpYjFPZTdWYmRFMWRjdXNiRUVwQkNzeVAtTTBHbS1ubjJxcUxDdHZ1dk5oMFozaHlha3doT05ETXlyY0VINFUwSXp0OG9GOGFzaTJ2V0dNVTNmTEZxVUNBUG1jQ3FuVnpPM3YwbVhyS09DNTVDdXgwQ1BMeTZWRnBGVkloZWlIM2c?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "earlyvotingforrunoffelectionsinpulaskicountyelsewhereinarkansasnearsendnorthwest"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Two people wounded in North Little Rock during afternoon shooting - Northwest Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdnFFQ25QbEFIczk5dFNqYnBEckZ0T28wZ205aW9WVFlfYk1SWjl6MXNVNUJuc2oxMmUwYkFkWVR2NkJ5aDVVZGdCLWdkWERDc1lzcm1FTEgzU2tFbHA4ZDQ3Q3FqMWVvRF9sNDVwbnRjN0ZDR09KejZDdW4xY3VYbGx4eTlvSGdYTkw2UXQ5d3cxOW1PVUdV?oc=5",
+   "source": "Northwest Arkansas Democrat-Gazette",
+   "published": 1795921800.0,
+   "first_seen": 1795958409.154462,
+   "section": "crime",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdnFFQ25QbEFIczk5dFNqYnBEckZ0T28wZ205aW9WVFlfYk1SWjl6MXNVNUJuc2oxMmUwYkFkWVR2NkJ5aDVVZGdCLWdkWERDc1lzcm1FTEgzU2tFbHA4ZDQ3Q3FqMWVvRF9sNDVwbnRjN0ZDR09KejZDdW4xY3VYbGx4eTlvSGdYTkw2UXQ5d3cxOW1PVUdV?oc=5"
+    },
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVG43T2tOUUlxMUhvMmh5eE9xNk9nVDJkUUJhdW5jcmtZdTJ0RzR2UGlDdklvWXhNN0VzX2puWUNIUlhSWDV1TG5jU0J2d3Bvc01RRnQ1V010NE5zVDZUZUxJTU9GYklVWk5LZUVoV2pzNHpFcVhSRzZWTlJ2Q3Z6N2xYUVkwdnBnLXlNVE1NT3BvY0s5Z0Y5bkc4UDF6UQ?oc=5"
+    }
+   ],
+   "source_count": 2,
+   "member_keys": [
+    "twopeoplewoundedinnorthlittlerockduringafternoonshootingnorthwestarkansasdemocra",
+    "twopeoplewoundedinnorthlittlerockduringafternoonshootingthearkansasdemocratgazet"
+   ]
+  },
   {
    "type": "article",
    "title": "North Little Rock’s 2027 budget includes $3.7 million in savings from unfilled jobs - The Arkansas Democrat-Gazette",
@@ -91,6 +162,28 @@
   },
   {
    "type": "article",
+   "title": "Gregory Allen Jenkins Obituary | Roller Funeral Homes | North Little Rock, AR - Tribute Archive",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04SmVuOUE4R2FDWThucjJnbWk0bm92bkNxYnY2QUlBbGZPU3E4cDBhdnFEWVhkM3hvdmg3UUxIS0daYlFZTGxfOEdGTnZUcHJzWTNnUlFXbVRLM0pLSDV0NDZzQjlJeEtOSnFaTkx0XzBVSDZ5eFFfcFpNQmI?oc=5",
+   "source": "Tribute Archive",
+   "published": 1795902458.0,
+   "first_seen": 1795905982.124448,
+   "section": "obits",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Tribute Archive",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04SmVuOUE4R2FDWThucjJnbWk0bm92bkNxYnY2QUlBbGZPU3E4cDBhdnFEWVhkM3hvdmg3UUxIS0daYlFZTGxfOEdGTnZUcHJzWTNnUlFXbVRLM0pLSDV0NDZzQjlJeEtOSnFaTkx0XzBVSDZ5eFFfcFpNQmI?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "gregoryallenjenkinsobituaryrollerfuneralhomesnorthlittlerockartributearchive"
+   ]
+  },
+  {
+   "type": "article",
    "title": "Robert White Obituary (1950 - 2026) - Paragould, AR - WMC - Legacy obituary",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEFHUTQ0ekpMMFV4bF9XMzZMdFFla3cxZV96d0t0STZSQXV4WGU2WWlETnFvMkxNSm93WF9tWUpPWjAwNHdhVXdjTURiY0J3MkJqWE85SmpXUXY1RHI5NlJIUlFjaUFYNEUzVWhxbl9RUS1QS1l0eHVjaWQyYlMtbEt2alEwM1Z0MmhRZDY3YzQ?oc=5",
    "source": "Legacy obituary",
@@ -131,6 +224,28 @@
    "source_count": 1,
    "member_keys": [
     "prairiegrovetohostpublicworkshoponparksmasterplanthearkansasdemocratgazette"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Little Rock bishop urges sympathy for people in U.S. illegally, calls immigration ‘God-given right’ - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZExTY1hVdVJGa1Z0U1YtazdJaXU3UHZqUUZ0OEFfVE12OS1pN3FZbksybExYYXducmtGNkxSTkVRTTd3Ty10d21Va0NYdDREMDB6Zkl3RnZ1OWQ2bHJ2NndzOF9jQ0dNOXBEY2ZCb09kZ1ZacUw4bUJ3OWo0eWVDOFJmRW4zSElrV3JhQzh3WTAyRi01bVJ5ZEx2TEY?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1795842000.0,
+   "first_seen": 1795958409.154462,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZExTY1hVdVJGa1Z0U1YtazdJaXU3UHZqUUZ0OEFfVE12OS1pN3FZbksybExYYXducmtGNkxSTkVRTTd3Ty10d21Va0NYdDREMDB6Zkl3RnZ1OWQ2bHJ2NndzOF9jQ0dNOXBEY2ZCb09kZ1ZacUw4bUJ3OWo0eWVDOFJmRW4zSElrV3JhQzh3WTAyRi01bVJ5ZEx2TEY?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "littlerockbishopurgessympathyforpeopleinusillegallycallsimmigrationgodgivenright"
    ]
   },
   {
@@ -620,28 +735,6 @@
   },
   {
    "type": "article",
-   "title": "Gregory Allen Jenkins Obituary | Roller Funeral Homes | North Little Rock, AR - Tribute Archive",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPajFUSmtsYlhETWFoUFVLTU4wb2M1WXlNc2IxTm9OZGh0M3UtUm5WandTSzJQWVRnU3h6S2ZEd3M3MkFrbmNlajdlRlRjVGNRcExJMnRQUUMtbEFrRUt5WTRvU1RKZ3ZPSVVCMFZETGFibDBtdFRZ?oc=5",
-   "source": "Tribute Archive",
-   "published": 1795593600.0,
-   "first_seen": 1795905982.124448,
-   "section": "obits",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "Tribute Archive",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPajFUSmtsYlhETWFoUFVLTU4wb2M1WXlNc2IxTm9OZGh0M3UtUm5WandTSzJQWVRnU3h6S2ZEd3M3MkFrbmNlajdlRlRjVGNRcExJMnRQUUMtbEFrRUt5WTRvU1RKZ3ZPSVVCMFZETGFibDBtdFRZ?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "gregoryallenjenkinsobituaryrollerfuneralhomesnorthlittlerockartributearchive"
-   ]
-  },
-  {
-   "type": "article",
    "title": "Booneville City Council discusses pay hikes for city employees; considers $50 raise for council members - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2dTNnZfcDY0TzBwUGE4aDdYRWlXQU1sQ1UtM2RvdGxSdXZNZ2hCeUdoY1p4ODE0TDRURjl2Mzc0eE45NG1mbWZTR1NVX18tN2l4RjhBZTlmRy05VUtxamE1VDkwNHFVUlprdVJaX2drZWRDbWhwNVNQZ0lmT09Id2hwTE9QRUJTSkRrT1ZxZlkzOERUdHoyUF9BeGs?oc=5",
    "source": "The Arkansas Democrat-Gazette",
@@ -845,28 +938,6 @@
   },
   {
    "type": "article",
-   "title": "North Little Rock police sergeant fired in connection with Flock camera investigation, appeal filed - KARK",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSWE0aEJWdEt4VUpKMGJpakR4WWhUb3JQYlR3VFZEZS1FNnBxQTczZU9lX1dWSFY5Qk1XMFpVcUMyVzNkaGRKaVk1Mk1KeDk3QXhZSlNhaU5XbDI4a2preUxydmdja0R5RGlXYVFOdzFhRk12djVleUFacV9kY2pYTmU3M21kN0VtbUhhVHhUUTF6cjh4SFVyb0F6U0NTTzBHVGFRZWdILVlTcThPcGNYS2psNDN3VW9TeGkwTk56YVo?oc=5",
-   "source": "KARK",
-   "published": 1795537402.0,
-   "first_seen": 1795224547.519633,
-   "section": "crime",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "KARK",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSWE0aEJWdEt4VUpKMGJpakR4WWhUb3JQYlR3VFZEZS1FNnBxQTczZU9lX1dWSFY5Qk1XMFpVcUMyVzNkaGRKaVk1Mk1KeDk3QXhZSlNhaU5XbDI4a2preUxydmdja0R5RGlXYVFOdzFhRk12djVleUFacV9kY2pYTmU3M21kN0VtbUhhVHhUUTF6cjh4SFVyb0F6U0NTTzBHVGFRZWdILVlTcThPcGNYS2psNDN3VW9TeGkwTk56YVo?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerockpolicesergeantfiredinconnectionwithflockcamerainvestigationappeal"
-   ]
-  },
-  {
-   "type": "article",
    "title": "North Little Rock Adopts 2026 City Budget - Hoodline",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQjJKR2xBNm1FcG55ZlI3dU9nVFFVUkNIeGtqOTJhZ3phdDIzV2R6dE5HdlhPWWN6V3E3anBFY0kzdzBUTmNGTDBRTzBJbW53OFlSU0daSnY4ZUMyYnJyekhXYXVtOVRtTTJ3WHYwdlVieDdVT0pqMXNaR3ROM2x6VElPU25xTjNaUk85UjBWdFc4OWo1d1hKdDVhSkJKTGhwdV9jWWNLSXpRQlNl?oc=5",
    "source": "Hoodline",
@@ -955,28 +1026,6 @@
   },
   {
    "type": "article",
-   "title": "Arkansas football evaluation of North Little Rock RB leads to offer - Whole Hog Sports",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczhOQ19ncTlRbTQ4TXZEcUhPcmxPa0ZtdlNER2hWQks4ZHV3dzZmcHB4RXpJSm1sWXBmSllfcDlmU2Nmd1IteElITE9COEVUYWY3Wnc5enVXT29NVUF4WDRQeF9hY3JRWnRfdU9wZkFCSG1mY19tWV8tV056bTZlaGdONVcwLUlUQlBWRHhOelpjVzhzaDhMTW8ycTJyQ1BneE5r?oc=5",
-   "source": "Whole Hog Sports",
-   "published": 1795507200.0,
-   "first_seen": 1795535446.47415,
-   "section": "sports",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "Whole Hog Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczhOQ19ncTlRbTQ4TXZEcUhPcmxPa0ZtdlNER2hWQks4ZHV3dzZmcHB4RXpJSm1sWXBmSllfcDlmU2Nmd1IteElITE9COEVUYWY3Wnc5enVXT29NVUF4WDRQeF9hY3JRWnRfdU9wZkFCSG1mY19tWV8tV056bTZlaGdONVcwLUlUQlBWRHhOelpjVzhzaDhMTW8ycTJyQ1BneE5r?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "arkansasfootballevaluationofnorthlittlerockrbleadstoofferwholehogsports"
-   ]
-  },
-  {
-   "type": "article",
    "title": "Linda Sue Keeling Obituary | Roller Funeral Homes | North Little Rock, AR - Tribute Archive",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kTlNpZFpjSDhTRXVIYUNQVDQzUGZITGxhamVIRHVWeTNEVlJYcktqTHJYMGFVZEdwNlo5Tl9ISXg4ZzYtNzZnd2x3REJqemhrNHQzbHNyMkVWSVBvWF9iaW91dE9DSG4yS01pWUxnZ0Fndw?oc=5",
    "source": "Tribute Archive",
@@ -995,6 +1044,28 @@
    "source_count": 1,
    "member_keys": [
     "lindasuekeelingobituaryrollerfuneralhomesnorthlittlerockartributearchive"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Arkansas football evaluation of North Little Rock RB leads to offer - Whole Hog Sports",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczhOQ19ncTlRbTQ4TXZEcUhPcmxPa0ZtdlNER2hWQks4ZHV3dzZmcHB4RXpJSm1sWXBmSllfcDlmU2Nmd1IteElITE9COEVUYWY3Wnc5enVXT29NVUF4WDRQeF9hY3JRWnRfdU9wZkFCSG1mY19tWV8tV056bTZlaGdONVcwLUlUQlBWRHhOelpjVzhzaDhMTW8ycTJyQ1BneE5r?oc=5",
+   "source": "Whole Hog Sports",
+   "published": 1795507200.0,
+   "first_seen": 1795535446.47415,
+   "section": "sports",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Whole Hog Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczhOQ19ncTlRbTQ4TXZEcUhPcmxPa0ZtdlNER2hWQks4ZHV3dzZmcHB4RXpJSm1sWXBmSllfcDlmU2Nmd1IteElITE9COEVUYWY3Wnc5enVXT29NVUF4WDRQeF9hY3JRWnRfdU9wZkFCSG1mY19tWV8tV056bTZlaGdONVcwLUlUQlBWRHhOelpjVzhzaDhMTW8ycTJyQ1BneE5r?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "arkansasfootballevaluationofnorthlittlerockrbleadstoofferwholehogsports"
    ]
   },
   {
@@ -1849,28 +1920,6 @@
   },
   {
    "type": "article",
-   "title": "North Little Rock police sergeant fired; official says he used Flock Safety camera for ‘personal matter’ - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTg3SFpadzVCVnFtTzFKSDhreHFscXF0cDdWdWg4ZHpqQzUxX0FLTmZfdG5zcjNsRFFiMm1fUDlneDFONGhhVXFRMFBlYldBbmNHRmpvSlNqb29PcjlTZjF5SFVTQmFSekdfeW9pVkpEVVl1R3J6WHliUGdIb1p2R0pOUGlwOEVRLTZFZENYMlh1QkoxNmRGUGszVEJjeHNJOWJZ?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1795221900.0,
-   "first_seen": 1795884660.992422,
-   "section": "crime",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTg3SFpadzVCVnFtTzFKSDhreHFscXF0cDdWdWg4ZHpqQzUxX0FLTmZfdG5zcjNsRFFiMm1fUDlneDFONGhhVXFRMFBlYldBbmNHRmpvSlNqb29PcjlTZjF5SFVTQmFSekdfeW9pVkpEVVl1R3J6WHliUGdIb1p2R0pOUGlwOEVRLTZFZENYMlh1QkoxNmRGUGszVEJjeHNJOWJZ?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerockpolicesergeantfiredofficialsaysheusedflocksafetycameraforpersonal"
-   ]
-  },
-  {
-   "type": "article",
    "title": "‘Mouse’ is North Little Rock’s ‘Lady Bird’ - Arkansas Times",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTZLaGhydjEzZXU2M00xZG9vLXhwYUR1bzJBZWR4c0JPeVUwVGxtaS1fTW5fMnhEbXZoSWFfM2FEaU1oclRQaEx1QmJHZkFuUEtXNXotR21vd0tsZTNEWlVDeF84aGZXTmlRQU1JOEJNQnBwZGIyR3FPNnQxa2stUHlWU0t3cUItTGpncHdJQQ?oc=5",
    "source": "Arkansas Times",
@@ -1977,6 +2026,33 @@
    "source_count": 1,
    "member_keys": [
     "garthbrookslittlerockticketsdroptodaywithnopresalehereshowtosecureyourseatsalcom"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "North Little Rock police sergeant fired; official says he used Flock Safety camera for ‘personal matter’ - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTg3SFpadzVCVnFtTzFKSDhreHFscXF0cDdWdWg4ZHpqQzUxX0FLTmZfdG5zcjNsRFFiMm1fUDlneDFONGhhVXFRMFBlYldBbmNHRmpvSlNqb29PcjlTZjF5SFVTQmFSekdfeW9pVkpEVVl1R3J6WHliUGdIb1p2R0pOUGlwOEVRLTZFZENYMlh1QkoxNmRGUGszVEJjeHNJOWJZ?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1795161600.0,
+   "first_seen": 1795224547.519633,
+   "section": "crime",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTg3SFpadzVCVnFtTzFKSDhreHFscXF0cDdWdWg4ZHpqQzUxX0FLTmZfdG5zcjNsRFFiMm1fUDlneDFONGhhVXFRMFBlYldBbmNHRmpvSlNqb29PcjlTZjF5SFVTQmFSekdfeW9pVkpEVVl1R3J6WHliUGdIb1p2R0pOUGlwOEVRLTZFZENYMlh1QkoxNmRGUGszVEJjeHNJOWJZ?oc=5"
+    },
+    {
+     "source": "KARK",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSWE0aEJWdEt4VUpKMGJpakR4WWhUb3JQYlR3VFZEZS1FNnBxQTczZU9lX1dWSFY5Qk1XMFpVcUMyVzNkaGRKaVk1Mk1KeDk3QXhZSlNhaU5XbDI4a2preUxydmdja0R5RGlXYVFOdzFhRk12djVleUFacV9kY2pYTmU3M21kN0VtbUhhVHhUUTF6cjh4SFVyb0F6U0NTTzBHVGFRZWdILVlTcThPcGNYS2psNDN3VW9TeGkwTk56YVo?oc=5"
+    }
+   ],
+   "source_count": 2,
+   "member_keys": [
+    "northlittlerockpolicesergeantfiredinconnectionwithflockcamerainvestigationappeal",
+    "northlittlerockpolicesergeantfiredofficialsaysheusedflocksafetycameraforpersonal"
    ]
   },
   {
@@ -3501,6 +3577,28 @@
    "source_count": 1,
    "member_keys": [
     "westhangsmorethanhalfahundredonlittlerockcentralwinning547thearkansasdemocratgaz"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "North Little Rock Football Schedule - MaxPreps",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGJ6MnN2blhud3Z1TWdiZWNKelJkVVBKVFdJZWZoUW5YV3diT1BHRUtRT0VIXzlVb2h4VHpHdmRxWjV4S0xIcHlyN0h2QVRnTjJuUGltdkZKR3pYcGRDYm1rdXk3UDZBbmVUUDVRV190cml4UTVnQl9EZ0VFWlo4YWREamlBWE1DLTdTdERHRlVPYnF5bWNsX3NPdWFJczZzNXc?oc=5",
+   "source": "MaxPreps",
+   "published": 1794643200.0,
+   "first_seen": 1795958409.154462,
+   "section": "sports",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "MaxPreps",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGJ6MnN2blhud3Z1TWdiZWNKelJkVVBKVFdJZWZoUW5YV3diT1BHRUtRT0VIXzlVb2h4VHpHdmRxWjV4S0xIcHlyN0h2QVRnTjJuUGltdkZKR3pYcGRDYm1rdXk3UDZBbmVUUDVRV190cml4UTVnQl9EZ0VFWlo4YWREamlBWE1DLTdTdERHRlVPYnF5bWNsX3NPdWFJczZzNXc?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "northlittlerockfootballschedulemaxpreps"
    ]
   },
   {
