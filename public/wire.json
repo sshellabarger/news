@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:21:03.414252-06:00",
+ "updated": "2026-12-18T11:41:20.900975-06:00",
  "place": "North Little Rock, Arkansas",
  "items": [
   {
@@ -22,6 +22,28 @@
     "littlerockschoolboardvotestodevelopinhouseschoolresourceofficerprogrambreakwithp"
    ],
    "first_seen": 1797592863.414252,
+   "section": "crime"
+  },
+  {
+   "type": "article",
+   "title": "Outlets of Little Rock says on social media it’s ‘in talks’ to open police substation at mall - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXZCYmtnekUyQ252TWVfWmJBQ3ZLd1lMcnBqdVd2bGdSZlZqc3Qtb092UmpZWDRTUnpjNDRObWtlZ0Jxc3ZSbXN5SnpzMnZYWkNhVDNnbm13VDdIbXJfZmczeG5MTTBqcG01SmxKbk5Zc0IzNGdHQzFtWmVRdDQyeC1VYURnb0Q1SjloazZPNzhfNDMyVlkxZVdPNFU1Zw?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797556500.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXZCYmtnekUyQ252TWVfWmJBQ3ZLd1lMcnBqdVd2bGdSZlZqc3Qtb092UmpZWDRTUnpjNDRObWtlZ0Jxc3ZSbXN5SnpzMnZYWkNhVDNnbm13VDdIbXJfZmczeG5MTTBqcG01SmxKbk5Zc0IzNGdHQzFtWmVRdDQyeC1VYURnb0Q1SjloazZPNzhfNDMyVlkxZVdPNFU1Zw?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "outletsoflittlerocksaysonsocialmediaitsintalkstoopenpolicesubstationatmalltheark"
+   ],
+   "first_seen": 1797615680.900975,
    "section": "crime"
   },
   {
@@ -121,14 +143,25 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
+   "num_comments": null,
    "sources": [
     {
      "source": "Arkansas Radio",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3JBRXdVS05lTUpTd3V1YjhKS29odlZ1RXdJMWlrWld1MjZOcWwxT3BXU2s1MnhyaG84X3d5Y3BmanVTWEJFSHlSa0NCMEo5RFVBLTdNMnlMWVlycUV0T2lLUEZTSi1qeWdXT2FUUWhlZFAzck5vbWR0YUF1R2U2UEtOLXV2LWZvSWU3d2t4dThLU2VObFZIeVRCakdFUkJ1M3lERktTUG0?oc=5"
+    },
+    {
+     "source": "River Valley Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzNlazJhMzg1UXNLejRka1BQU0pLSGVfb1NkeGc1WnlwdHhHbUE4Y1lRd000Uzc4YjNMUXZJcHlnemJUSmRCeTdydnZaV2doSTRRTzhjU3plaENnNHdNMVFua0lmdjk3YllnRzM0S1RSenkzY2tMcWU0S0VxeWhJVS1fYkc4Y1g5YmQyMUpjZzNQYVN4azFPMzhhbWx3dmxDNlZCLXFuVQ?oc=5"
+    },
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSml2US03VDVZaUJubjBucHlWdm5uQ3ZxaHBJMXd1bmF6dHpFSVVTSGRuM1VsZzZFUmlSaC0wZFN4Snk5ZzEteGlNNm9ZajhiVFJsR1lLMFFaV3VOeXNCeDdrRE05SldWSXFRUHJKT1I3aTZlWlNDZllNWWdqQXVGNUtNd2tyNHRCcno1Y09BSlFIYzQxcVhNNQ?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 3,
    "member_keys": [
+    "fortsmithofficerwoundedinshootoutnamedarkansasofficeroftheyearthearkansasdemocra",
+    "fortsmithpoliceofficerkylenewmannamedarkansasofficeroftheyearatannualawardslunch",
     "searcyofficernamednortheastarkansasofficeroftheyear2026arkansasradio"
    ],
    "first_seen": 1797550590.379907,
@@ -224,28 +257,6 @@
   },
   {
    "type": "article",
-   "title": "Little Rock man gets 27-year sentence for federal gun, drug crimes following his conviction last year - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLS00My1RU1Y2NUlaOWp3MGItSzNyOE9PMEVjb3dXUGI3ZGNNbnlXUjZhMkhaNDlCQ0pyMUNYQXNBYzI2d3Vtdm9UTlpDVFY4SER4UnFVMGNYQW9UQ0g1eDB3Z2pyWWpRR3RxOXFkdmNMaElhVXh5LU5nV3Bod0lkTTZlODNKSzdfR0RJaWl6UGJaUHhZSGhXZ01Fb0F5cmR0MkNqUA?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1797480000.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLS00My1RU1Y2NUlaOWp3MGItSzNyOE9PMEVjb3dXUGI3ZGNNbnlXUjZhMkhaNDlCQ0pyMUNYQXNBYzI2d3Vtdm9UTlpDVFY4SER4UnFVMGNYQW9UQ0g1eDB3Z2pyWWpRR3RxOXFkdmNMaElhVXh5LU5nV3Bod0lkTTZlODNKSzdfR0RJaWl6UGJaUHhZSGhXZ01Fb0F5cmR0MkNqUA?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "littlerockmangets27yearsentenceforfederalgundrugcrimesfollowinghisconvictionlast"
-   ],
-   "first_seen": 1797536586.560916,
-   "section": "crime"
-  },
-  {
-   "type": "article",
    "title": "Outlets of Little Rock closes for day Wednesday afternoon after report of shots fired - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTlKNTF2YlhRRG9ZdXpoWHoyV1pyQ3NlaXlsby1DWlZGU1NnMmFHUDYydlhUYlNfczJUQzhIZmVvWlE1ZnE4N051SDY0ajl5UXoyaldoLWs0LWJOTU9IWHRFc0d6a0VaaTZCUngteGRnWGpxYlR4MkM2OVMwMWlPcmdPTFJLcUhCQzExaUdtZkRYdGZzOW1XZnZuMWdjamM?oc=5",
    "source": "The Arkansas Democrat-Gazette",
@@ -290,26 +301,24 @@
   },
   {
    "type": "article",
-   "title": "Levon Helm Exhibition Free at ACANSA in North Little Rock - Arkansas Radio",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVQwbW1pd0ZtY01KY0NsWG1XZEU2Q015NDFrY3dYMjZXSjhiMlhtUktGb3FUbGxWVm9jUE81TDZ1UjEyLTdjUkk2UmM3c2VnNUl6amljM010RHJRclFjcVpqMmJLM3hRSU5rZWJwU0lTX0Z2OU41QnFuNXdOSzhWWGdNRmhVaERRWEtEYmdZTkJPbEU5SzV4cw?oc=5",
-   "source": "Arkansas Radio",
-   "published": 1797458346.0,
+   "title": "Fleur Cafe and Pastry in Little Rock sets target opening date in January - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekhUQVVwQzJoalM4Qi1ua0NSY2taN0FuOUN3Q0FiSld4cVRveHdjdlFyazNOR1JmT3FuVVN1aEkxeUx5Q1dCMFE2dWYySjJOWTZnM1dYeXBGdGtnZjdWUmVSQlpQb09BTFE1SUF3SG9VeWZzV014eUpKajNVWWsyQ1dGNXZ6MTV2UjBISkN5ZkpqaFVJcWtfcEFDTzctUQ?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797440520.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
-   "num_comments": null,
    "sources": [
     {
-     "source": "Arkansas Radio",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVQwbW1pd0ZtY01KY0NsWG1XZEU2Q015NDFrY3dYMjZXSjhiMlhtUktGb3FUbGxWVm9jUE81TDZ1UjEyLTdjUkk2UmM3c2VnNUl6amljM010RHJRclFjcVpqMmJLM3hRSU5rZWJwU0lTX0Z2OU41QnFuNXdOSzhWWGdNRmhVaERRWEtEYmdZTkJPbEU5SzV4cw?oc=5"
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekhUQVVwQzJoalM4Qi1ua0NSY2taN0FuOUN3Q0FiSld4cVRveHdjdlFyazNOR1JmT3FuVVN1aEkxeUx5Q1dCMFE2dWYySjJOWTZnM1dYeXBGdGtnZjdWUmVSQlpQb09BTFE1SUF3SG9VeWZzV014eUpKajNVWWsyQ1dGNXZ6MTV2UjBISkN5ZkpqaFVJcWtfcEFDTzctUQ?oc=5"
     }
    ],
    "source_count": 1,
    "member_keys": [
-    "freelevonhelmexhibitioninnorthlittlerockarkansasradio",
-    "levonhelmexhibitionfreeatacansainnorthlittlerockarkansasradio"
+    "fleurcafeandpastryinlittlerocksetstargetopeningdateinjanuarythearkansasdemocratg"
    ],
-   "first_seen": 1797468907.933571,
+   "first_seen": 1797615680.900975,
    "section": "major"
   },
   {
@@ -476,28 +485,6 @@
    ],
    "first_seen": 1797408084.787984,
    "section": "crime"
-  },
-  {
-   "type": "article",
-   "title": "ArDOT closes Hwy. 70 bridge over I-440 after strike, causing traffic backup - KATV",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHFOMXFEelprSnVfaGZEaUg5VDBUb1pndEFDUWRLNUVYNHVKYUVJRnBUVE90Rm9WZEhsZXpKRmdRSUozNHBGeTc2LXNZbENPZ0pxMGZUSXI3VUJIbDl3SGFfV3k1NG5aTWFTWkpBNGJUZHNLbDFnbEg5cHgtVkZiTkxTQThTd3ljbU1icTI3d0dBLUJQd0RxOWtTenZMMUVLTHE0?oc=5",
-   "source": "KATV",
-   "published": 1797365430.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "KATV",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHFOMXFEelprSnVfaGZEaUg5VDBUb1pndEFDUWRLNUVYNHVKYUVJRnBUVE90Rm9WZEhsZXpKRmdRSUozNHBGeTc2LXNZbENPZ0pxMGZUSXI3VUJIbDl3SGFfV3k1NG5aTWFTWkpBNGJUZHNLbDFnbEg5cHgtVkZiTkxTQThTd3ljbU1icTI3d0dBLUJQd0RxOWtTenZMMUVLTHE0?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "ardotcloseshwy70bridgeoveri440afterstrikecausingtrafficbackupkatv"
-   ],
-   "first_seen": 1797592863.414252,
-   "section": "major"
   }
  ]
 }

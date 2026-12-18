@@ -6,12 +6,20 @@
     <atom:link href="https://dirtydogtown.news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>The Wire: North Little Rock, Arkansas news and public discussion, gathered hourly by dirtydogtown.news. Every item links to its source.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:21:03 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:41:20 -0600</lastBuildDate>
     <item>
       <title>Little Rock School Board votes to develop in-house school resource officer program, break with Police Department - The Arkansas Democrat-Gazette</title>
       <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNdmxJa3hPOGtZM3VHNno0cW1IT1VXeEhOM2dUN3YwUzVWcDFyS2hjd3RBbTFieXV2Y0FjUzRuLUdIN2ZSUE12LTlPRnNHbzJYNVV5TzAwR2dDaGhFMk1SeU82a2Rxd3hHam12aE9SckhKQVhqWFE5Yk9OcVBrUUhpeThPd19lTGxKdmN2aV9rQ1JzcmFZRmVkQmxVbGJ2UQ?oc=5</link>
       <guid isPermaLink="false">dogtown-littlerockschoolboardvotestodevelopinhouseschoolresourceofficerprogrambreakwithp</guid>
       <pubDate>Fri, 18 Dec 2026 03:50:00 +0000</pubDate>
+      <category>Crime &amp; Safety</category>
+      <description>Source: The Arkansas Democrat-Gazette</description>
+    </item>
+    <item>
+      <title>Outlets of Little Rock says on social media it’s ‘in talks’ to open police substation at mall - The Arkansas Democrat-Gazette</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOeXZCYmtnekUyQ252TWVfWmJBQ3ZLd1lMcnBqdVd2bGdSZlZqc3Qtb092UmpZWDRTUnpjNDRObWtlZ0Jxc3ZSbXN5SnpzMnZYWkNhVDNnbm13VDdIbXJfZmczeG5MTTBqcG01SmxKbk5Zc0IzNGdHQzFtWmVRdDQyeC1VYURnb0Q1SjloazZPNzhfNDMyVlkxZVdPNFU1Zw?oc=5</link>
+      <guid isPermaLink="false">dogtown-outletsoflittlerocksaysonsocialmediaitsintalkstoopenpolicesubstationatmalltheark</guid>
+      <pubDate>Fri, 18 Dec 2026 01:15:00 +0000</pubDate>
       <category>Crime &amp; Safety</category>
       <description>Source: The Arkansas Democrat-Gazette</description>
     </item>
@@ -53,7 +61,7 @@
       <guid isPermaLink="false">dogtown-searcyofficernamednortheastarkansasofficeroftheyear2026arkansasradio</guid>
       <pubDate>Thu, 17 Dec 2026 20:22:30 +0000</pubDate>
       <category>Major News</category>
-      <description>Source: Arkansas Radio</description>
+      <description>Sources: Arkansas Radio, River Valley Democrat-Gazette, The Arkansas Democrat-Gazette</description>
     </item>
     <item>
       <title>Little Rock man arrested in 2021 deadly shooting of 18-year-old on University Avenue - KARK</title>
@@ -88,14 +96,6 @@
       <description>Source: Arkansas Business</description>
     </item>
     <item>
-      <title>Little Rock man gets 27-year sentence for federal gun, drug crimes following his conviction last year - The Arkansas Democrat-Gazette</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQLS00My1RU1Y2NUlaOWp3MGItSzNyOE9PMEVjb3dXUGI3ZGNNbnlXUjZhMkhaNDlCQ0pyMUNYQXNBYzI2d3Vtdm9UTlpDVFY4SER4UnFVMGNYQW9UQ0g1eDB3Z2pyWWpRR3RxOXFkdmNMaElhVXh5LU5nV3Bod0lkTTZlODNKSzdfR0RJaWl6UGJaUHhZSGhXZ01Fb0F5cmR0MkNqUA?oc=5</link>
-      <guid isPermaLink="false">dogtown-littlerockmangets27yearsentenceforfederalgundrugcrimesfollowinghisconvictionlast</guid>
-      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
-      <category>Crime &amp; Safety</category>
-      <description>Source: The Arkansas Democrat-Gazette</description>
-    </item>
-    <item>
       <title>Outlets of Little Rock closes for day Wednesday afternoon after report of shots fired - The Arkansas Democrat-Gazette</title>
       <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTlKNTF2YlhRRG9ZdXpoWHoyV1pyQ3NlaXlsby1DWlZGU1NnMmFHUDYydlhUYlNfczJUQzhIZmVvWlE1ZnE4N051SDY0ajl5UXoyaldoLWs0LWJOTU9IWHRFc0d6a0VaaTZCUngteGRnWGpxYlR4MkM2OVMwMWlPcmdPTFJLcUhCQzExaUdtZkRYdGZzOW1XZnZuMWdjamM?oc=5</link>
       <guid isPermaLink="false">dogtown-outletsoflittlerockclosesfordaywednesdayafternoonafterreportofshotsfiredthearkan</guid>
@@ -112,12 +112,12 @@
       <description>Source: THV11</description>
     </item>
     <item>
-      <title>Levon Helm Exhibition Free at ACANSA in North Little Rock - Arkansas Radio</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVQwbW1pd0ZtY01KY0NsWG1XZEU2Q015NDFrY3dYMjZXSjhiMlhtUktGb3FUbGxWVm9jUE81TDZ1UjEyLTdjUkk2UmM3c2VnNUl6amljM010RHJRclFjcVpqMmJLM3hRSU5rZWJwU0lTX0Z2OU41QnFuNXdOSzhWWGdNRmhVaERRWEtEYmdZTkJPbEU5SzV4cw?oc=5</link>
-      <guid isPermaLink="false">dogtown-levonhelmexhibitionfreeatacansainnorthlittlerockarkansasradio</guid>
-      <pubDate>Wed, 16 Dec 2026 21:59:06 +0000</pubDate>
+      <title>Fleur Cafe and Pastry in Little Rock sets target opening date in January - The Arkansas Democrat-Gazette</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNekhUQVVwQzJoalM4Qi1ua0NSY2taN0FuOUN3Q0FiSld4cVRveHdjdlFyazNOR1JmT3FuVVN1aEkxeUx5Q1dCMFE2dWYySjJOWTZnM1dYeXBGdGtnZjdWUmVSQlpQb09BTFE1SUF3SG9VeWZzV014eUpKajNVWWsyQ1dGNXZ6MTV2UjBISkN5ZkpqaFVJcWtfcEFDTzctUQ?oc=5</link>
+      <guid isPermaLink="false">dogtown-fleurcafeandpastryinlittlerocksetstargetopeningdateinjanuarythearkansasdemocratg</guid>
+      <pubDate>Wed, 16 Dec 2026 17:02:00 +0000</pubDate>
       <category>Major News</category>
-      <description>Source: Arkansas Radio</description>
+      <description>Source: The Arkansas Democrat-Gazette</description>
     </item>
     <item>
       <title>Bobby J. Thompson Obituary | Superior Funeral Services | North Little Rock, AR - Tribute Archive</title>
@@ -166,14 +166,6 @@
       <pubDate>Tue, 15 Dec 2026 22:59:42 +0000</pubDate>
       <category>Crime &amp; Safety</category>
       <description>Sources: Yahoo, THV11</description>
-    </item>
-    <item>
-      <title>ArDOT closes Hwy. 70 bridge over I-440 after strike, causing traffic backup - KATV</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHFOMXFEelprSnVfaGZEaUg5VDBUb1pndEFDUWRLNUVYNHVKYUVJRnBUVE90Rm9WZEhsZXpKRmdRSUozNHBGeTc2LXNZbENPZ0pxMGZUSXI3VUJIbDl3SGFfV3k1NG5aTWFTWkpBNGJUZHNLbDFnbEg5cHgtVkZiTkxTQThTd3ljbU1icTI3d0dBLUJQd0RxOWtTenZMMUVLTHE0?oc=5</link>
-      <guid isPermaLink="false">dogtown-ardotcloseshwy70bridgeoveri440afterstrikecausingtrafficbackupkatv</guid>
-      <pubDate>Tue, 15 Dec 2026 20:10:30 +0000</pubDate>
-      <category>Major News</category>
-      <description>Source: KATV</description>
     </item>
   </channel>
 </rss>
