@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:29:42.273615-06:00",
+ "updated": "2026-12-20T23:32:00.087221-06:00",
  "place": "North Little Rock, Arkansas",
  "items": [
   {
@@ -158,6 +158,28 @@
   },
   {
    "type": "article",
+   "title": "Arrest of suspect 5 1/2 years after Little Rock slaying followed traffic stop, car chase, police say - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRi0yVWsxbWpEUHZKS3M4T09xNG9iYVNDMm9NeWtyNERBWkNlUzhpYXlmN2ZoMXVPTTFLS3FDTk9yRkZ6Qlh6clFSeFRFTDdVMm9fS2dCZVdBQmxpb2FnVEhWUzNKQm5rbTZCOFB5SkZ3TEpYazJLT3BIeU11Q1lyUWJZMTYwQXRwMUhPZzgtdy1XNVJ5QjJiblh6a1FsZVEwWng4?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797642000.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRi0yVWsxbWpEUHZKS3M4T09xNG9iYVNDMm9NeWtyNERBWkNlUzhpYXlmN2ZoMXVPTTFLS3FDTk9yRkZ6Qlh6clFSeFRFTDdVMm9fS2dCZVdBQmxpb2FnVEhWUzNKQm5rbTZCOFB5SkZ3TEpYazJLT3BIeU11Q1lyUWJZMTYwQXRwMUhPZzgtdy1XNVJ5QjJiblh6a1FsZVEwWng4?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "arrestofsuspect512yearsafterlittlerockslayingfollowedtrafficstopcarchasepolicesa"
+   ],
+   "first_seen": 1797630950.011297,
+   "section": "crime"
+  },
+  {
+   "type": "article",
    "title": "Hill, financial experts meet in Little Rock to look at AI’s impact on banks, federal regulators - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUR0VDNPNzA4bWdtVlg4MVJBcnpqT2ZwYmkzUDRoSk9SNVVYWjR6OUl6N25QLXVIUThDc3R0dk5RVElRc3E5RUxzZms2R0s0NDV3cTA1RWI0Q0xoTEU5LVlsUnRRUXVCeU0wd05odEUxeWFXaHZiWUZrZGFZQVRnU0NxOGlIa0FMVVoyWEFrSkpybXFpallnTzJGVEpwRVZ6WU1fQ0NR?oc=5",
    "source": "The Arkansas Democrat-Gazette",
@@ -199,6 +221,28 @@
    ],
    "first_seen": 1797642905.142097,
    "section": "sports"
+  },
+  {
+   "type": "article",
+   "title": "Little Rock School Board votes to develop in-house school resource officer program, break with Police Department - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmxJa3hPOGtZM3VHNno0cW1IT1VXeEhOM2dUN3YwUzVWcDFyS2hjd3RBbTFieXV2Y0FjUzRuLUdIN2ZSUE12LTlPRnNHbzJYNVV5TzAwR2dDaGhFMk1SeU82a2Rxd3hHam12aE9SckhKQVhqWFE5Yk9OcVBrUUhpeThPd19lTGxKdmN2aV9rQ1JzcmFZRmVkQmxVbGJ2UQ?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797565800.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmxJa3hPOGtZM3VHNno0cW1IT1VXeEhOM2dUN3YwUzVWcDFyS2hjd3RBbTFieXV2Y0FjUzRuLUdIN2ZSUE12LTlPRnNHbzJYNVV5TzAwR2dDaGhFMk1SeU82a2Rxd3hHam12aE9SckhKQVhqWFE5Yk9OcVBrUUhpeThPd19lTGxKdmN2aV9rQ1JzcmFZRmVkQmxVbGJ2UQ?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "littlerockschoolboardvotestodevelopinhouseschoolresourceofficerprogrambreakwithp"
+   ],
+   "first_seen": 1797831120.087221,
+   "section": "crime"
   },
   {
    "type": "article",
@@ -357,53 +401,25 @@
   },
   {
    "type": "article",
-   "title": "Arrest made in 2021 killing of North Little Rock teen, Little Rock police say - KATV",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHJicnVEOThXY0tONzBVTmdwUjlwc3BWbHJCbTdoUkFPOE5wc1hYVElXQmJrWVJaaWl1cFQzTkF4eXY4SlRMM0czUk95dlBpdWtQeUJGSmdaZ0VKLUNqZFBNNzhkYzI4SVdDZWdsNGFvdU54bEFha2VZZldIQXVmSzdhZ3g5ZExvLWdyd0pLVkVIV2R1TUdyTkRMWkQ1bzJrV01KeEJnaw?oc=5",
-   "source": "KATV",
-   "published": 1797532836.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "KATV",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHJicnVEOThXY0tONzBVTmdwUjlwc3BWbHJCbTdoUkFPOE5wc1hYVElXQmJrWVJaaWl1cFQzTkF4eXY4SlRMM0czUk95dlBpdWtQeUJGSmdaZ0VKLUNqZFBNNzhkYzI4SVdDZWdsNGFvdU54bEFha2VZZldIQXVmSzdhZ3g5ZExvLWdyd0pLVkVIV2R1TUdyTkRMWkQ1bzJrV01KeEJnaw?oc=5"
-    },
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRi0yVWsxbWpEUHZKS3M4T09xNG9iYVNDMm9NeWtyNERBWkNlUzhpYXlmN2ZoMXVPTTFLS3FDTk9yRkZ6Qlh6clFSeFRFTDdVMm9fS2dCZVdBQmxpb2FnVEhWUzNKQm5rbTZCOFB5SkZ3TEpYazJLT3BIeU11Q1lyUWJZMTYwQXRwMUhPZzgtdy1XNVJ5QjJiblh6a1FsZVEwWng4?oc=5"
-    }
-   ],
-   "source_count": 2,
-   "member_keys": [
-    "arrestmadein2021killingofnorthlittlerockteenlittlerockpolicesaykatv",
-    "arrestofsuspect512yearsafterlittlerockslayingfollowedtrafficstopcarchasepolicesa"
-   ],
-   "first_seen": 1797630950.011297,
-   "section": "crime"
-  },
-  {
-   "type": "article",
-   "title": "North Little Rock Rental Community Sells for $4.5M - Arkansas Business",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEFMdTFDYlFCOGI5bHZHOUQ0MjdFTG9mU1BWYXdyTDJFdGdvQVJoRVNhRUNoYjN2dks3QTgydkx6RjhMdFJxOXl1NUhLQkVlemVPV0N2RVprS0U4UW56bEV0S3FNNV9vZFh3T1hBQ2drUG9DMWNockdOQi1sOGRtVWFOR21xclZ2WmF2NW16X21rcVBwVGc?oc=5",
-   "source": "Arkansas Business",
-   "published": 1797524696.0,
+   "title": "Little Rock man arrested in 2021 deadly shooting of 18-year-old on University Avenue - KARK",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUlRFRVU0NUdqbGdqN2lST0Rkb3RfdVByZUlVcmNnejFNT2NjRUlNd0VRaXhaS2MwNEttZXp0VlRPOUxlY1h4R2F6Vm1XSm9BbTZmdk5oeUE2Q0NfSG4tQjJtM2xJaWFOTFRsaVROa1M1VVZwenV4YlpOT1U5cUctamthaTFpeEdfQkNPX0ZHa09GOFVYc3dwbTFqLWpYNVZxS0Q0aHd0RVJlc09kZXRCNzFR?oc=5",
+   "source": "KARK",
+   "published": 1797536915.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
    "sources": [
     {
-     "source": "Arkansas Business",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEFMdTFDYlFCOGI5bHZHOUQ0MjdFTG9mU1BWYXdyTDJFdGdvQVJoRVNhRUNoYjN2dks3QTgydkx6RjhMdFJxOXl1NUhLQkVlemVPV0N2RVprS0U4UW56bEV0S3FNNV9vZFh3T1hBQ2drUG9DMWNockdOQi1sOGRtVWFOR21xclZ2WmF2NW16X21rcVBwVGc?oc=5"
+     "source": "KARK",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUlRFRVU0NUdqbGdqN2lST0Rkb3RfdVByZUlVcmNnejFNT2NjRUlNd0VRaXhaS2MwNEttZXp0VlRPOUxlY1h4R2F6Vm1XSm9BbTZmdk5oeUE2Q0NfSG4tQjJtM2xJaWFOTFRsaVROa1M1VVZwenV4YlpOT1U5cUctamthaTFpeEdfQkNPX0ZHa09GOFVYc3dwbTFqLWpYNVZxS0Q0aHd0RVJlc09kZXRCNzFR?oc=5"
     }
    ],
    "source_count": 1,
    "member_keys": [
-    "northlittlerockrentalcommunitysellsfor45markansasbusiness"
+    "littlerockmanarrestedin2021deadlyshootingof18yearoldonuniversityavenuekark"
    ],
-   "first_seen": 1797550590.379907,
-   "section": "major"
+   "first_seen": 1797831120.087221,
+   "section": "crime"
   },
   {
    "type": "article",
