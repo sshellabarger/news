@@ -1,13 +1,19 @@
 {
- "updated": "2026-12-24T13:29:57.672076-06:00",
+ "updated": "2026-12-25T13:17:32.220098-06:00",
  "meetings": [
   {
    "body": "council",
-   "title": "City Council — regular meeting",
+   "title": "NLR City Council Meeting",
    "start": "2026-12-28T18:00:00",
-   "location": "City Hall Council Chambers, 300 Main St",
-   "url": "https://nlr.ar.gov/events/category/city-council/",
-   "computed": true
+   "location": "North Little Rock City Hall",
+   "url": "https://nlr.ar.gov/event/nlr-city-council-meeting/2026-12-28/"
+  },
+  {
+   "body": "council",
+   "title": "2027 North Little Rock City Council Swearing-In Ceremony",
+   "start": "2027-01-04T10:00:00",
+   "location": "North Little Rock City Hall",
+   "url": "https://nlr.ar.gov/event/2027-north-little-rock-city-council-swearing-in-ceremony/"
   },
   {
    "body": "school",
@@ -79,6 +85,14 @@
    "start": "2027-02-18T17:30:00",
    "location": "NLRSD Administration Building, 2400 Willow St",
    "url": "https://go.boarddocs.com/ar/nlrsd/Board.nsf/public",
+   "computed": true
+  },
+  {
+   "body": "council",
+   "title": "City Council — regular meeting",
+   "start": "2027-02-22T18:00:00",
+   "location": "City Hall Council Chambers, 300 Main St",
+   "url": "https://nlr.ar.gov/events/category/city-council/",
    "computed": true
   }
  ]
