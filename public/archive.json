@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T19:22:33.098911-06:00",
+ "updated": "2026-12-25T02:57:38.203337-06:00",
  "items": [
   {
    "type": "article",
    "title": "Little Rock police officer who held gun to man’s head in August set to return to duty - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlVGRnJSdFN2endjRmJYUldqUWJTSkdxZG1QQ3dRMGNJTVI3X01vTXA3SmpSbnVVRzdHNGFUdnlFbUZkUXhZbUs1UlptZ0ZoNHhwZU1VUjJXdk55ZXJuenB4Wi1yQnpRUUN6V21CaUdpd3dFc0J1d1EtenFmSzZWTVF2S1hPcVpqT0ZwYm5PVnlkSWw5NUFGUkp3b2I?oc=5",
    "source": "The Arkansas Democrat-Gazette",
-   "published": 1798159200.0,
+   "published": 1798159363.0,
    "first_seen": 1798161753.098911,
    "section": "crime",
    "snippet": "",
@@ -522,11 +522,16 @@
     {
      "source": "The Arkansas Democrat-Gazette",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM053NVhDRzdDaWVkRTZVcVFBaXBOYjZnYlB6TDZITGQ5RUFMcXJtNTdsOU0zenQzczNjNHFidTJ3UUlHUkZSeXRKeHAwd21KODlOZ0J0TXJYQzl6bXdZeXlGa0cyQTA4djVETmhNem1sS3B3OFNORkNLa1NObXRIYUtnRlkzcnZTOTBtUjRJMjB0UktiaDg4VUVnNA?oc=5"
+    },
+    {
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmWl85T3dSQzYxekFxQjlDLTNfNzBtWUUtQmx4QW56QzBiaXF1Zl8xaFNRVktkWnAtd0FHMTNOTDZldkdEdl9wLUdFcTZFd2I5RkxiT1E4M25kOXptMURpdGpYTzVHeHpCN25fdnAtWQ?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "member_keys": [
-    "centralarkansasrestaurantsopenonchristmasevechristmasdaythearkansasdemocratgazet"
+    "centralarkansasrestaurantsopenonchristmasevechristmasdaythearkansasdemocratgazet",
+    "christmasclosingsnorthwestarkansasdemocratgazette"
    ]
   },
   {
@@ -571,28 +576,6 @@
    "source_count": 1,
    "member_keys": [
     "littlerockarnationalweatherservicegov"
-   ]
-  },
-  {
-   "type": "article",
-   "title": "Arkansas State Police Troopers honored at 2026 Officer of th... - NEA Town Courier",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5",
-   "source": "NEA Town Courier",
-   "published": 1797953418.0,
-   "first_seen": 1797550590.379907,
-   "section": "crime",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "NEA Town Courier",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "arkansasstatepolicetroopershonoredat2026officerofthneatowncourier"
    ]
   },
   {
@@ -1385,6 +1368,33 @@
    "source_count": 1,
    "member_keys": [
     "recordsdeskatlittlerockpolicedepartmentnolongerprovidingpublicaccesstoreportsonv"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "ARKANSAS STATE POLICE TROOPERS HONORED AT 2026 OFFICER OF THE YEAR AWARDS - Arkansas Department of Public Safety (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW80VTg1SlMxOUg5VTZxV2RUYjNza0Y0S3J4dkpCOF9Wb0UyNFk2OXNpTnVHSmNUTzY4dTRPMl9ITjB0YUZvVjFUaldBUGVmSFlzMDdMSzJfYktiTU5KNlA5UjJqQlVId2ZlSDctNk9oNEotNWE2NTJ5Um9zdjNxV0tJNTRwbF91XzdSbW9DTnN3d0Q1ck1XbFg1NEJSazNhOEVEd1c2bw?oc=5",
+   "source": "Arkansas Department of Public Safety (.gov)",
+   "published": 1797550044.0,
+   "first_seen": 1797550590.379907,
+   "section": "crime",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Arkansas Department of Public Safety (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW80VTg1SlMxOUg5VTZxV2RUYjNza0Y0S3J4dkpCOF9Wb0UyNFk2OXNpTnVHSmNUTzY4dTRPMl9ITjB0YUZvVjFUaldBUGVmSFlzMDdMSzJfYktiTU5KNlA5UjJqQlVId2ZlSDctNk9oNEotNWE2NTJ5Um9zdjNxV0tJNTRwbF91XzdSbW9DTnN3d0Q1ck1XbFg1NEJSazNhOEVEd1c2bw?oc=5"
+    },
+    {
+     "source": "NEA Town Courier",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5"
+    }
+   ],
+   "source_count": 2,
+   "member_keys": [
+    "arkansasstatepolicetroopershonoredat2026officeroftheyearawardsarkansasdepartment",
+    "arkansasstatepolicetroopershonoredat2026officerofthneatowncourier"
    ]
   },
   {

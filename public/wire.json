@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:22:33.098911-06:00",
+ "updated": "2026-12-25T02:57:38.203337-06:00",
  "place": "North Little Rock, Arkansas",
  "items": [
   {
@@ -7,7 +7,7 @@
    "title": "Little Rock police officer who held gun to man’s head in August set to return to duty - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlVGRnJSdFN2endjRmJYUldqUWJTSkdxZG1QQ3dRMGNJTVI3X01vTXA3SmpSbnVVRzdHNGFUdnlFbUZkUXhZbUs1UlptZ0ZoNHhwZU1VUjJXdk55ZXJuenB4Wi1yQnpRUUN6V21CaUdpd3dFc0J1d1EtenFmSzZWTVF2S1hPcVpqT0ZwYm5PVnlkSWw5NUFGUkp3b2I?oc=5",
    "source": "The Arkansas Democrat-Gazette",
-   "published": 1798159200.0,
+   "published": 1798159363.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
@@ -23,28 +23,6 @@
    ],
    "first_seen": 1798161753.098911,
    "section": "crime"
-  },
-  {
-   "type": "article",
-   "title": "North Little Rock Boys Varsity Basketball @ Parkview - MaxPreps",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVBRZHlxYnBJSEVIRGxkSGRxeTlydGpFOVllZ0hKX1FjNkNpOVhnX0lJTFZKbHpuUWI0cTBuMXJaMFNfazg4TzF4RTU0WXBzOW9jMlZYZWRVR0M1Q0hHNnNwbUNXdUNyNkh4MDJFUWtMd18zeEwtZmhZN3N3cXZnZDk1bFA4YnBRQmh0ZnJwOFdwV3VUVy03NmFsTGx1YmlQc0h5eU5GQTJLa2tfODRYdTVOX19KMy1IQjFud1lfMW0xVUpuTHlNRXFmSnVZTzNKVmc?oc=5",
-   "source": "MaxPreps",
-   "published": 1798145574.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "MaxPreps",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVBRZHlxYnBJSEVIRGxkSGRxeTlydGpFOVllZ0hKX1FjNkNpOVhnX0lJTFZKbHpuUWI0cTBuMXJaMFNfazg4TzF4RTU0WXBzOW9jMlZYZWRVR0M1Q0hHNnNwbUNXdUNyNkh4MDJFUWtMd18zeEwtZmhZN3N3cXZnZDk1bFA4YnBRQmh0ZnJwOFdwV3VUVy03NmFsTGx1YmlQc0h5eU5GQTJLa2tfODRYdTVOX19KMy1IQjFud1lfMW0xVUpuTHlNRXFmSnVZTzNKVmc?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerockboysvarsitybasketballparkviewmaxpreps"
-   ],
-   "first_seen": 1798161753.098911,
-   "section": "sports"
   },
   {
    "type": "article",
@@ -202,28 +180,6 @@
   },
   {
    "type": "article",
-   "title": "Bonnie M. Jones, age 59 - A Natural State Funeral Service",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XdklxcXJmdlkwejBVMmpNSzA0WlRlYm1QN0JkUDFxcGliQmVya01QaVMxS01RV3F4a0Z3ZFlnNlIzX3NpTGtiYThHUXlYWE81Tm02Z3BhNW5SVy00WGstcFJSLWE1QTJmRWFFSUp2dTV4bkQ0dU9adC1n?oc=5",
-   "source": "A Natural State Funeral Service",
-   "published": 1798043581.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "A Natural State Funeral Service",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XdklxcXJmdlkwejBVMmpNSzA0WlRlYm1QN0JkUDFxcGliQmVya01QaVMxS01RV3F4a0Z3ZFlnNlIzX3NpTGtiYThHUXlYWE81Tm02Z3BhNW5SVy00WGstcFJSLWE1QTJmRWFFSUp2dTV4bkQ0dU9adC1n?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "bonniemjonesage59anaturalstatefuneralservice"
-   ],
-   "first_seen": 1798055816.773867,
-   "section": "obits"
-  },
-  {
-   "type": "article",
    "title": "Crystal Young-Haskins returns to Little Rock Police Department as new chief - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0NjWmozWlpsSEdHa3F4eENHZng3LVo0QnhBQ2ptV0pjTG1lVWxhOElkSnp4c0ttTmcwMG0zUXVBQ0hjMGNSSkM3T3ZfTk81V2ZZdEdOVGhFSHl3bXhQeVR2d3BjWE9odFUxSlBvMzBLVDd6Skhta2diU3pscW13MlRqNlctSTRUTjlwbGVFWEZwRUEwVTNsbQ?oc=5",
    "source": "The Arkansas Democrat-Gazette",
@@ -312,47 +268,25 @@
   },
   {
    "type": "article",
-   "title": "Report of exchange of gunfire preceded Outlets of Little Rock’s early closing on Dec. 16 - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk1IYWFWa29pWldwOEo2UkdDY3YyRTVmbmFvdmVyM1g0Wno5aE1ENUZrWlJqbTlXSHN3SHNmcmduRE5Jb2JLXzdOOXVNV3o5ai1GXzB4bFN5U19yQlh5Z2lielNqd1ZCX3dwSzdkM2pCVUgxT3B0ZE1jU0dWS05RQXlZTG0xV21vbC1JNWdHclBNalp0eFZwUEFWU3hCRWc?oc=5",
+   "title": "Little Rock School District seeks community’s help to design the district - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXNsSzBzRVE0OWJvcVg0aGFNaXB6MXJsWEx5X1VpRFRhMnpBXzVVYjhNRWJaZnQ3VDctX2toemVxNngwQUpwMDNPUXB6TTlPQVJsZ2F5S2tqTkQ2V2dtcm9MRjlIelY3WFVlYUZBeWxXVjNkTVV5bXQ2QmZFVEU3STJTWDB2UWduMWNoT3NuVXpJMmtqdDc4Rmc5Z3NNNFU?oc=5",
    "source": "The Arkansas Democrat-Gazette",
-   "published": 1797987900.0,
+   "published": 1797984000.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
    "sources": [
     {
      "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk1IYWFWa29pWldwOEo2UkdDY3YyRTVmbmFvdmVyM1g0Wno5aE1ENUZrWlJqbTlXSHN3SHNmcmduRE5Jb2JLXzdOOXVNV3o5ai1GXzB4bFN5U19yQlh5Z2lielNqd1ZCX3dwSzdkM2pCVUgxT3B0ZE1jU0dWS05RQXlZTG0xV21vbC1JNWdHclBNalp0eFZwUEFWU3hCRWc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXNsSzBzRVE0OWJvcVg0aGFNaXB6MXJsWEx5X1VpRFRhMnpBXzVVYjhNRWJaZnQ3VDctX2toemVxNngwQUpwMDNPUXB6TTlPQVJsZ2F5S2tqTkQ2V2dtcm9MRjlIelY3WFVlYUZBeWxXVjNkTVV5bXQ2QmZFVEU3STJTWDB2UWduMWNoT3NuVXpJMmtqdDc4Rmc5Z3NNNFU?oc=5"
     }
    ],
    "source_count": 1,
    "member_keys": [
-    "reportofexchangeofgunfireprecededoutletsoflittlerocksearlyclosingondec16thearkan"
+    "littlerockschooldistrictseekscommunityshelptodesignthedistrictthearkansasdemocra"
    ],
-   "first_seen": 1798005358.640561,
-   "section": "crime"
-  },
-  {
-   "type": "article",
-   "title": "Dog that fatally mauled Little Rock man was unregistered pit bull previously called ‘dangerous’ by city - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkZIOHJsdEJsQ0xOaWNWenZZejlJaGstQTVKUFdPeEk3RnpNOUFDOWlsTXNOaEFoOXg5VGthWExzNE5VSC1lUkhtRnJaMXRoN2ZlNl9pa2VXNGhJSXZDQmh3cmYwUFo0NFktQ0pDTTBzVGZoM3N6eWl5dTlGQzR3U0ZRWXprcTQxcFNFLTl1aVFQclNYd0lpQXB0VzA?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1797985260.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkZIOHJsdEJsQ0xOaWNWenZZejlJaGstQTVKUFdPeEk3RnpNOUFDOWlsTXNOaEFoOXg5VGthWExzNE5VSC1lUkhtRnJaMXRoN2ZlNl9pa2VXNGhJSXZDQmh3cmYwUFo0NFktQ0pDTTBzVGZoM3N6eWl5dTlGQzR3U0ZRWXprcTQxcFNFLTl1aVFQclNYd0lpQXB0VzA?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "dogthatfatallymauledlittlerockmanwasunregisteredpitbullpreviouslycalleddangerous"
-   ],
-   "first_seen": 1798033307.392509,
-   "section": "crime"
+   "first_seen": 1798189058.203337,
+   "section": "major"
   },
   {
    "type": "article",
@@ -385,40 +319,24 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
+   "num_comments": null,
    "sources": [
     {
      "source": "The Arkansas Democrat-Gazette",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM053NVhDRzdDaWVkRTZVcVFBaXBOYjZnYlB6TDZITGQ5RUFMcXJtNTdsOU0zenQzczNjNHFidTJ3UUlHUkZSeXRKeHAwd21KODlOZ0J0TXJYQzl6bXdZeXlGa0cyQTA4djVETmhNem1sS3B3OFNORkNLa1NObXRIYUtnRlkzcnZTOTBtUjRJMjB0UktiaDg4VUVnNA?oc=5"
+    },
+    {
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmWl85T3dSQzYxekFxQjlDLTNfNzBtWUUtQmx4QW56QzBiaXF1Zl8xaFNRVktkWnAtd0FHMTNOTDZldkdEdl9wLUdFcTZFd2I5RkxiT1E4M25kOXptMURpdGpYTzVHeHpCN25fdnAtWQ?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "member_keys": [
-    "centralarkansasrestaurantsopenonchristmasevechristmasdaythearkansasdemocratgazet"
+    "centralarkansasrestaurantsopenonchristmasevechristmasdaythearkansasdemocratgazet",
+    "christmasclosingsnorthwestarkansasdemocratgazette"
    ],
    "first_seen": 1798005358.640561,
    "section": "major"
-  },
-  {
-   "type": "article",
-   "title": "Arkansas State Police Troopers honored at 2026 Officer of th... - NEA Town Courier",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5",
-   "source": "NEA Town Courier",
-   "published": 1797953418.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "NEA Town Courier",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "arkansasstatepolicetroopershonoredat2026officerofthneatowncourier"
-   ],
-   "first_seen": 1798126836.823598,
-   "section": "crime"
   },
   {
    "type": "article",
@@ -576,28 +494,6 @@
   },
   {
    "type": "article",
-   "title": "Little Rock Police Restrict Access to Violent-Felony Reports - Hoodline",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXdmX2gwUzVLcUlBUGFCMFk2dDd0M0w0OTZmaU0zd0J0MzhnUE9ITmsybklZTGtlRHRPRUNSbEhlelhTRUVyRUgyYndxLXVJdHhPN0RZR0lvd1dPOHVOYkQyQkxVNXdFdzdBTmlkYnFCS3MwU1ItRUxIb19LQUJESm55WTZaenpZZEpYbWEyMksxZWRm?oc=5",
-   "source": "Hoodline",
-   "published": 1797728214.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXdmX2gwUzVLcUlBUGFCMFk2dDd0M0w0OTZmaU0zd0J0MzhnUE9ITmsybklZTGtlRHRPRUNSbEhlelhTRUVyRUgyYndxLXVJdHhPN0RZR0lvd1dPOHVOYkQyQkxVNXdFdzdBTmlkYnFCS3MwU1ItRUxIb19LQUJESm55WTZaenpZZEpYbWEyMksxZWRm?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "littlerockpolicerestrictaccesstoviolentfelonyreportshoodline"
-   ],
-   "first_seen": 1798161753.098911,
-   "section": "crime"
-  },
-  {
-   "type": "article",
    "title": "104 Valley View Dr, North Little Rock, AR 72118 - Realtor.com",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVppV3Rad2lCa1RseGx4VFpxcm1XVE52S1phaDY5QklZMEZKTDZDaHRkU0pVXzhQNUpUd1AyMGhwT0ZwMW9zMGw1SmdjUFJXMWdSemR0YVl6dGRjV0VKdElWMmhCT3hxMGZrS1FCMmRBTUJfZ0xZY3c5bDJ1QmJhZE5hRGZCbmxydHc1MkI4MFBCSE5iaXY5ZA?oc=5",
    "source": "Realtor.com",
@@ -617,6 +513,78 @@
    ],
    "first_seen": 1798097027.033947,
    "section": "major"
+  },
+  {
+   "type": "article",
+   "title": "Arizona vs. Arkansas basketball odds, point spread and over/under - Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHoxNkVUY1BFZHdNSTVQOFdwMXhGR0dYRWctTWtESUtXUG92a3NmQjg1d3dYdl9TLVVXLVczQlVndlRPZDNkX2NobEVuVFY2VXhxQzJ3SU5yUVk1ZEw2TzJ4VFVhTGlBeWM4ck5uUmFnNFpERUo4bm91MTZjbW9RQXZqMTRoYkd3VUdkWktYanMtM3E0QXEwdzFsZ050dkN2VGluRg?oc=5",
+   "source": "Sports Illustrated",
+   "published": 1797631349.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHoxNkVUY1BFZHdNSTVQOFdwMXhGR0dYRWctTWtESUtXUG92a3NmQjg1d3dYdl9TLVVXLVczQlVndlRPZDNkX2NobEVuVFY2VXhxQzJ3SU5yUVk1ZEw2TzJ4VFVhTGlBeWM4ck5uUmFnNFpERUo4bm91MTZjbW9RQXZqMTRoYkd3VUdkWktYanMtM3E0QXEwdzFsZ050dkN2VGluRg?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "arizonavsarkansasbasketballoddspointspreadandoverundersportsillustrated"
+   ],
+   "first_seen": 1798189058.203337,
+   "section": "sports"
+  },
+  {
+   "type": "article",
+   "title": "Records desk at Little Rock Police Department no longer providing public access to reports on violent felonies - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTJTaC1hUHEweW1YSUYxSE1CYXJ6ZlczTU9yOGpnYmpOLURYY0R5WEdBeloyNE5IZ25vZjlYajEtU08xNnRqMGRNUHZDTm1uWGhOMTg4MzdvdDl6dU5Ta3p6RVZuQTFvdlhVdWRTeHd4cDFoQlhDeDRwS1hXWUpXOFdGQ3hyN0wyOThyUHdZVEZNeTFYSEZxT3JJOVl5TEp2a0VIbA?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797555000.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTJTaC1hUHEweW1YSUYxSE1CYXJ6ZlczTU9yOGpnYmpOLURYY0R5WEdBeloyNE5IZ25vZjlYajEtU08xNnRqMGRNUHZDTm1uWGhOMTg4MzdvdDl6dU5Ta3p6RVZuQTFvdlhVdWRTeHd4cDFoQlhDeDRwS1hXWUpXOFdGQ3hyN0wyOThyUHdZVEZNeTFYSEZxT3JJOVl5TEp2a0VIbA?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "recordsdeskatlittlerockpolicedepartmentnolongerprovidingpublicaccesstoreportsonv"
+   ],
+   "first_seen": 1798189058.203337,
+   "section": "crime"
+  },
+  {
+   "type": "article",
+   "title": "ARKANSAS STATE POLICE TROOPERS HONORED AT 2026 OFFICER OF THE YEAR AWARDS - Arkansas Department of Public Safety (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW80VTg1SlMxOUg5VTZxV2RUYjNza0Y0S3J4dkpCOF9Wb0UyNFk2OXNpTnVHSmNUTzY4dTRPMl9ITjB0YUZvVjFUaldBUGVmSFlzMDdMSzJfYktiTU5KNlA5UjJqQlVId2ZlSDctNk9oNEotNWE2NTJ5Um9zdjNxV0tJNTRwbF91XzdSbW9DTnN3d0Q1ck1XbFg1NEJSazNhOEVEd1c2bw?oc=5",
+   "source": "Arkansas Department of Public Safety (.gov)",
+   "published": 1797550044.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Arkansas Department of Public Safety (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW80VTg1SlMxOUg5VTZxV2RUYjNza0Y0S3J4dkpCOF9Wb0UyNFk2OXNpTnVHSmNUTzY4dTRPMl9ITjB0YUZvVjFUaldBUGVmSFlzMDdMSzJfYktiTU5KNlA5UjJqQlVId2ZlSDctNk9oNEotNWE2NTJ5Um9zdjNxV0tJNTRwbF91XzdSbW9DTnN3d0Q1ck1XbFg1NEJSazNhOEVEd1c2bw?oc=5"
+    },
+    {
+     "source": "NEA Town Courier",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5"
+    }
+   ],
+   "source_count": 2,
+   "member_keys": [
+    "arkansasstatepolicetroopershonoredat2026officeroftheyearawardsarkansasdepartment",
+    "arkansasstatepolicetroopershonoredat2026officerofthneatowncourier"
+   ],
+   "first_seen": 1798126836.823598,
+   "section": "crime"
   }
  ]
 }
