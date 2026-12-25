@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:57:38.203337-06:00",
+ "updated": "2026-12-25T10:32:17.576521-06:00",
  "items": [
   {
    "type": "article",
@@ -525,13 +525,37 @@
     },
     {
      "source": "Northwest Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmWl85T3dSQzYxekFxQjlDLTNfNzBtWUUtQmx4QW56QzBiaXF1Zl8xaFNRVktkWnAtd0FHMTNOTDZldkdEdl9wLUdFcTZFd2I5RkxiT1E4M25kOXptMURpdGpYTzVHeHpCN25fdnAtWQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GTTJ4WGpCSnJwZG5RY2VCaVR0TUVKdnZ3dVZvSnF4MlNicTNrOW84ZlFrSHU2ZFlXeVNydV9qSUN3TWxwU3V0WDVRR3B4ZVdoWFBEYWg0Uld1aVNFbWkydG5ydmp4djlNeThRYkY4UQ?oc=5"
     }
    ],
    "source_count": 2,
    "member_keys": [
     "centralarkansasrestaurantsopenonchristmasevechristmasdaythearkansasdemocratgazet",
-    "christmasclosingsnorthwestarkansasdemocratgazette"
+    "christmasclosingsnorthwestarkansasdemocratgazette",
+    "sixpeopleinjuredinchristmasmorningshootinginnorthlittlerocknorthwestarkansasdemo",
+    "sixpeopleinjuredinchristmasmorningshootinginnorthlittlerockthearkansasdemocratga"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Walter Butler Obituary - North Little Rock, AR - Dignity Memorial",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGt5VGUtZHJxV2xJX3U3cFpCczJOeWdrdlVEWWRjVjRrLXpNRF9pendGaWlUVDNvREdtbVFlV3Q2Q2ZWRmYxb0tVblVaNUxiVmlyeUFyQVFSYkprUjJ0UC1INDVFZmhBcHZ4LXNJTlA5TlJ5ck9xYTc0d3F4ZExEUkVyNjZESTB1cnlVaFRKOA?oc=5",
+   "source": "Dignity Memorial",
+   "published": 1797961732.0,
+   "first_seen": 1798216337.576521,
+   "section": "obits",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Dignity Memorial",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGt5VGUtZHJxV2xJX3U3cFpCczJOeWdrdlVEWWRjVjRrLXpNRF9pendGaWlUVDNvREdtbVFlV3Q2Q2ZWRmYxb0tVblVaNUxiVmlyeUFyQVFSYkprUjJ0UC1INDVFZmhBcHZ4LXNJTlA5TlJ5ck9xYTc0d3F4ZExEUkVyNjZESTB1cnlVaFRKOA?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "walterbutlerobituarynorthlittlerockardignitymemorial"
    ]
   },
   {
@@ -576,6 +600,28 @@
    "source_count": 1,
    "member_keys": [
     "littlerockarnationalweatherservicegov"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Arkansas State Police Troopers honored at 2026 Officer of th... - NEA Town Courier",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5",
+   "source": "NEA Town Courier",
+   "published": 1797953418.0,
+   "first_seen": 1797550590.379907,
+   "section": "crime",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "NEA Town Courier",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "arkansasstatepolicetroopershonoredat2026officerofthneatowncourier"
    ]
   },
   {
@@ -822,28 +868,6 @@
   },
   {
    "type": "article",
-   "title": "Leah Marie Sears Obituary | Roller Funeral Homes | North Little Rock, AR - Tribute Archive",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oc2VONTB0Q2FsZXE5RzlCbFRQUDBVV3g4b3VORzZZX2tDZGVFX1JmMEZtdVozYW5ubk9SZFNfSGY3MzJLYmlYS01fZjFNMU9WTW96QTRidVRtZTBiV1hKYVVNSVl0NDByS1pZSXFNQWRRd1ZYZVE?oc=5",
-   "source": "Tribute Archive",
-   "published": 1797840000.0,
-   "first_seen": 1798147001.214005,
-   "section": "obits",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "Tribute Archive",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oc2VONTB0Q2FsZXE5RzlCbFRQUDBVV3g4b3VORzZZX2tDZGVFX1JmMEZtdVozYW5ubk9SZFNfSGY3MzJLYmlYS01fZjFNMU9WTW96QTRidVRtZTBiV1hKYVVNSVl0NDByS1pZSXFNQWRRd1ZYZVE?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "leahmariesearsobituaryrollerfuneralhomesnorthlittlerockartributearchive"
-   ]
-  },
-  {
-   "type": "article",
    "title": "Shirley Ruth Collins Obituary Dec 21, 2026 - www.smithfamilycares.com",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbWZTUTNDc2VqaWpMZjhYZmE3a283UWllN3FjUHktX2dXVk1tWTdsTTlidGVxeDFzZ2V4ekYzQ1BhWjlpNlU1MnhMWDB5RFVTSW1aeHJtU1VOaFhyN1VGcDBJQ3RvV09mVWVZ?oc=5",
    "source": "www.smithfamilycares.com",
@@ -862,6 +886,28 @@
    "source_count": 1,
    "member_keys": [
     "shirleyruthcollinsobituarydec212026wwwsmithfamilycarescom"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "Leah Marie Sears Obituary | Roller Funeral Homes | North Little Rock, AR - Tribute Archive",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oc2VONTB0Q2FsZXE5RzlCbFRQUDBVV3g4b3VORzZZX2tDZGVFX1JmMEZtdVozYW5ubk9SZFNfSGY3MzJLYmlYS01fZjFNMU9WTW96QTRidVRtZTBiV1hKYVVNSVl0NDByS1pZSXFNQWRRd1ZYZVE?oc=5",
+   "source": "Tribute Archive",
+   "published": 1797840000.0,
+   "first_seen": 1798147001.214005,
+   "section": "obits",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Tribute Archive",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oc2VONTB0Q2FsZXE5RzlCbFRQUDBVV3g4b3VORzZZX2tDZGVFX1JmMEZtdVozYW5ubk9SZFNfSGY3MzJLYmlYS01fZjFNMU9WTW96QTRidVRtZTBiV1hKYVVNSVl0NDByS1pZSXFNQWRRd1ZYZVE?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "leahmariesearsobituaryrollerfuneralhomesnorthlittlerockartributearchive"
    ]
   },
   {
@@ -1368,33 +1414,6 @@
    "source_count": 1,
    "member_keys": [
     "recordsdeskatlittlerockpolicedepartmentnolongerprovidingpublicaccesstoreportsonv"
-   ]
-  },
-  {
-   "type": "article",
-   "title": "ARKANSAS STATE POLICE TROOPERS HONORED AT 2026 OFFICER OF THE YEAR AWARDS - Arkansas Department of Public Safety (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW80VTg1SlMxOUg5VTZxV2RUYjNza0Y0S3J4dkpCOF9Wb0UyNFk2OXNpTnVHSmNUTzY4dTRPMl9ITjB0YUZvVjFUaldBUGVmSFlzMDdMSzJfYktiTU5KNlA5UjJqQlVId2ZlSDctNk9oNEotNWE2NTJ5Um9zdjNxV0tJNTRwbF91XzdSbW9DTnN3d0Q1ck1XbFg1NEJSazNhOEVEd1c2bw?oc=5",
-   "source": "Arkansas Department of Public Safety (.gov)",
-   "published": 1797550044.0,
-   "first_seen": 1797550590.379907,
-   "section": "crime",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "Arkansas Department of Public Safety (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW80VTg1SlMxOUg5VTZxV2RUYjNza0Y0S3J4dkpCOF9Wb0UyNFk2OXNpTnVHSmNUTzY4dTRPMl9ITjB0YUZvVjFUaldBUGVmSFlzMDdMSzJfYktiTU5KNlA5UjJqQlVId2ZlSDctNk9oNEotNWE2NTJ5Um9zdjNxV0tJNTRwbF91XzdSbW9DTnN3d0Q1ck1XbFg1NEJSazNhOEVEd1c2bw?oc=5"
-    },
-    {
-     "source": "NEA Town Courier",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUl0VzdNdnVSZV9FbkRaVmdYSWRMMXZwSGVxN1dDVnFxcDRUV0dvOUh5VHkzdW84Y3NoLUtqbGwtbWd0cU1VaVBHYzAxX05Dc2xCUXpqZHhLc3hSdlRGQXpYemhHX0NWeXMtYlA2eFI4YWNtb1RHSkNaMmg4TVUzY244TkcwVVBoTDE2dHNzQkFBRzBkUjh2WGxpVTRuSkF3NHQ3dkNXTXFFOWhyNTFVaExrYXV4T2VYZHc?oc=5"
-    }
-   ],
-   "source_count": 2,
-   "member_keys": [
-    "arkansasstatepolicetroopershonoredat2026officeroftheyearawardsarkansasdepartment",
-    "arkansasstatepolicetroopershonoredat2026officerofthneatowncourier"
    ]
   },
   {
