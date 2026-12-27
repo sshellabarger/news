@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-27T13:42:33.578486-06:00",
+ "updated": "2026-12-27T17:48:24.879580-06:00",
  "items": [
+  {
+   "type": "article",
+   "title": "Formosan termites confirmed in Arkansas for the first time - KATV",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnp3NFJxOHAtb01WZU1JY0U2NG5lckpDcGpGWXB1U3d0a3pURWludllsNWNKaFNmQ2Fsc0ZMZ3ZLY1dFWENUWDFSWVZaTXNxTnU2NHVManFSNjM5RHFBYW9WMk4zZ0hLTkJHV3pvMTIzemsyRTZQeXBkaUZkb25UdmlJRllMNnFxVVhxSldUOA?oc=5",
+   "source": "KATV",
+   "published": 1798407462.0,
+   "first_seen": 1798415304.87958,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "KATV",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnp3NFJxOHAtb01WZU1JY0U2NG5lckpDcGpGWXB1U3d0a3pURWludllsNWNKaFNmQ2Fsc0ZMZ3ZLY1dFWENUWDFSWVZaTXNxTnU2NHVManFSNjM5RHFBYW9WMk4zZ0hLTkJHV3pvMTIzemsyRTZQeXBkaUZkb25UdmlJRllMNnFxVVhxSldUOA?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "formosantermitesconfirmedinarkansasforthefirsttimekatv"
+   ]
+  },
+  {
+   "type": "article",
+   "title": "OPINION | REX NELSON: Arkansans of the Year - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aRmp3cUhOU0hOa1ZUUDZhYmNDT1Rab0pZNmhYSlJuWWFwenBEWTc1Sk1jMHZyLW8tellqOUppS2RBQkFMNHYxQ0hFQWFZT1NlbTFOa2hBSm9YYTdLMnhkMFNSdVI0azJrUnBxb29PQ2plbXlDTG0taWJ3?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1798359480.0,
+   "first_seen": 1798415304.87958,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aRmp3cUhOU0hOa1ZUUDZhYmNDT1Rab0pZNmhYSlJuWWFwenBEWTc1Sk1jMHZyLW8tellqOUppS2RBQkFMNHYxQ0hFQWFZT1NlbTFOa2hBSm9YYTdLMnhkMFNSdVI0azJrUnBxb29PQ2plbXlDTG0taWJ3?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "opinionrexnelsonarkansansoftheyearthearkansasdemocratgazette"
+   ]
+  },
   {
    "type": "article",
    "title": "Little Rock, Pulaski County Special school districts set 2027-28 calendar - The Arkansas Democrat-Gazette",
@@ -196,7 +240,6 @@
    ],
    "source_count": 1,
    "member_keys": [
-    "arkansansoftheyearthearkansasdemocratgazette",
     "fundingchallengesslowworkonlittlerockparksbutseveralprojectswillbeginnextyearthe"
    ]
   },
@@ -674,6 +717,28 @@
   },
   {
    "type": "article",
+   "title": "Bonnie M. Jones Obituary (2026) - Little Rock, AR - A Natural State Funeral Service & Crematory - Legacy | Obituary",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUgwd0lqblJGRkZsY2RTSkR1a0thQjludndYN0ZyeUZ3dmR4SHYtaktPWUZXM0xycVZKYjNqemZMYWpxZDBPeV9FTmIzZnVGLU96STVicm56WVhZNGRUZjB2R0h6ckYxVExkbDJVd090eVpmelFNcm1COGtNbFJkdw?oc=5",
+   "source": "Legacy | Obituary",
+   "published": 1798054044.0,
+   "first_seen": 1798415304.87958,
+   "section": "obits",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Legacy | Obituary",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUgwd0lqblJGRkZsY2RTSkR1a0thQjludndYN0ZyeUZ3dmR4SHYtaktPWUZXM0xycVZKYjNqemZMYWpxZDBPeV9FTmIzZnVGLU96STVicm56WVhZNGRUZjB2R0h6ckYxVExkbDJVd090eVpmelFNcm1COGtNbFJkdw?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "bonniemjonesobituary2026littlerockaranaturalstatefuneralservicecrematorylegacyob"
+   ]
+  },
+  {
+   "type": "article",
    "title": "Bonnie M. Jones, age 59 - A Natural State Funeral Service",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XdklxcXJmdlkwejBVMmpNSzA0WlRlYm1QN0JkUDFxcGliQmVya01QaVMxS01RV3F4a0Z3ZFlnNlIzX3NpTGtiYThHUXlYWE81Tm02Z3BhNW5SVy00WGstcFJSLWE1QTJmRWFFSUp2dTV4bkQ0dU9adC1n?oc=5",
    "source": "A Natural State Funeral Service",
@@ -736,28 +801,6 @@
    "source_count": 1,
    "member_keys": [
     "millwoodgirlsvarsitybasketballvsnorthlittlerockmaxpreps"
-   ]
-  },
-  {
-   "type": "article",
-   "title": "North Little Rock police bring holiday gifts and company to nursing home residents - KATV",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaDVjU0ZHbWxFSTE1c3NrWGlmUXdKcWhDeHZlNWdJeWdSazU1eVl5c01tSFZTX2trYjVnZmtsR3VXVVlBVzVFbDJ1TG4yWTJNV1ZjakN2ak5rMllYTmZiRFpNSEZhZGlnLXRlT3dNVG5iTGpXSEhIa2IyMFZZWWJRa3E2MVNKcjM3VXBmd1plbzFZRDJ3dU9jUDE4QjlqWThnSFNhdnZiSXJHRTNpV0dvbjlBMk1KTHB0RVNsMFhVLV83QXN4dDNVZG43WEstbWt3dUpiVms1Q251TzZpVkNMY05obzNjcXk5dzh2RDdOQUR0R1g4SzQzNjl6Y3ZSbW10SjdORDJJaHFJMWpZZG5aTzAyaHV6aGdEUl83STMtMA?oc=5",
-   "source": "KATV",
-   "published": 1798013149.0,
-   "first_seen": 1798161753.098911,
-   "section": "crime",
-   "snippet": "",
-   "discussion_url": "",
-   "num_comments": null,
-   "sources": [
-    {
-     "source": "KATV",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaDVjU0ZHbWxFSTE1c3NrWGlmUXdKcWhDeHZlNWdJeWdSazU1eVl5c01tSFZTX2trYjVnZmtsR3VXVVlBVzVFbDJ1TG4yWTJNV1ZjakN2ak5rMllYTmZiRFpNSEZhZGlnLXRlT3dNVG5iTGpXSEhIa2IyMFZZWWJRa3E2MVNKcjM3VXBmd1plbzFZRDJ3dU9jUDE4QjlqWThnSFNhdnZiSXJHRTNpV0dvbjlBMk1KTHB0RVNsMFhVLV83QXN4dDNVZG43WEstbWt3dUpiVms1Q251TzZpVkNMY05obzNjcXk5dzh2RDdOQUR0R1g4SzQzNjl6Y3ZSbW10SjdORDJJaHFJMWpZZG5aTzAyaHV6aGdEUl83STMtMA?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerockpolicebringholidaygiftsandcompanytonursinghomeresidentskatv"
    ]
   },
   {
@@ -885,11 +928,16 @@
     {
      "source": "THV11",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZksyUTdBaVh1QnRGaTZrd1dRaU1sM0hBRmd0aFNkT2FkSWl2RlY5ZTVGcVlxUjJBN09YeWxuNUxPeU1sVlZGTk5od0JjaEZuY3hIU3k1YmZ5Y0xEaE9qek5YZzZDdm9NNDhKZ043eGxuUzg1TzVXc29nSXdfcEgxWXdsOWlfOHE3WG9RQ0xwaGhjOGpjN3R2N2QtVXJFV1lvamlwV0wyei1jSVVSLTVFTS1oX1YtQXZaQ1J4NEhUX2NFb2RNbUlfSHppWWp6Nm5oLTZ3OUpRX1lWaF9GOU1SRzhIcw?oc=5"
+    },
+    {
+     "source": "KATV",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaDVjU0ZHbWxFSTE1c3NrWGlmUXdKcWhDeHZlNWdJeWdSazU1eVl5c01tSFZTX2trYjVnZmtsR3VXVVlBVzVFbDJ1TG4yWTJNV1ZjakN2ak5rMllYTmZiRFpNSEZhZGlnLXRlT3dNVG5iTGpXSEhIa2IyMFZZWWJRa3E2MVNKcjM3VXBmd1plbzFZRDJ3dU9jUDE4QjlqWThnSFNhdnZiSXJHRTNpV0dvbjlBMk1KTHB0RVNsMFhVLV83QXN4dDNVZG43WEstbWt3dUpiVms1Q251TzZpVkNMY05obzNjcXk5dzh2RDdOQUR0R1g4SzQzNjl6Y3ZSbW10SjdORDJJaHFJMWpZZG5aTzAyaHV6aGdEUl83STMtMA?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "member_keys": [
-    "northlittlerockpolicebringholidaycheertoseniorcenterthv11"
+    "northlittlerockpolicebringholidaycheertoseniorcenterthv11",
+    "northlittlerockpolicebringholidaygiftsandcompanytonursinghomeresidentskatv"
    ]
   },
   {

@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-27T13:42:33.578486-06:00",
+ "updated": "2026-12-27T17:48:24.879580-06:00",
  "place": "North Little Rock, Arkansas",
  "items": [
+  {
+   "type": "article",
+   "title": "Formosan termites confirmed in Arkansas for the first time - KATV",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnp3NFJxOHAtb01WZU1JY0U2NG5lckpDcGpGWXB1U3d0a3pURWludllsNWNKaFNmQ2Fsc0ZMZ3ZLY1dFWENUWDFSWVZaTXNxTnU2NHVManFSNjM5RHFBYW9WMk4zZ0hLTkJHV3pvMTIzemsyRTZQeXBkaUZkb25UdmlJRllMNnFxVVhxSldUOA?oc=5",
+   "source": "KATV",
+   "published": 1798407462.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "KATV",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnp3NFJxOHAtb01WZU1JY0U2NG5lckpDcGpGWXB1U3d0a3pURWludllsNWNKaFNmQ2Fsc0ZMZ3ZLY1dFWENUWDFSWVZaTXNxTnU2NHVManFSNjM5RHFBYW9WMk4zZ0hLTkJHV3pvMTIzemsyRTZQeXBkaUZkb25UdmlJRllMNnFxVVhxSldUOA?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "formosantermitesconfirmedinarkansasforthefirsttimekatv"
+   ],
+   "first_seen": 1798415304.87958,
+   "section": "major"
+  },
+  {
+   "type": "article",
+   "title": "OPINION | REX NELSON: Arkansans of the Year - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aRmp3cUhOU0hOa1ZUUDZhYmNDT1Rab0pZNmhYSlJuWWFwenBEWTc1Sk1jMHZyLW8tellqOUppS2RBQkFMNHYxQ0hFQWFZT1NlbTFOa2hBSm9YYTdLMnhkMFNSdVI0azJrUnBxb29PQ2plbXlDTG0taWJ3?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1798359480.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aRmp3cUhOU0hOa1ZUUDZhYmNDT1Rab0pZNmhYSlJuWWFwenBEWTc1Sk1jMHZyLW8tellqOUppS2RBQkFMNHYxQ0hFQWFZT1NlbTFOa2hBSm9YYTdLMnhkMFNSdVI0azJrUnBxb29PQ2plbXlDTG0taWJ3?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "opinionrexnelsonarkansansoftheyearthearkansasdemocratgazette"
+   ],
+   "first_seen": 1798415304.87958,
+   "section": "major"
+  },
   {
    "type": "article",
    "title": "Little Rock, Pulaski County Special school districts set 2027-28 calendar - The Arkansas Democrat-Gazette",
@@ -165,7 +209,6 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
-   "num_comments": null,
    "sources": [
     {
      "source": "The Arkansas Democrat-Gazette",
@@ -174,7 +217,6 @@
    ],
    "source_count": 1,
    "member_keys": [
-    "arkansansoftheyearthearkansasdemocratgazette",
     "fundingchallengesslowworkonlittlerockparksbutseveralprojectswillbeginnextyearthe"
    ],
    "first_seen": 1798278691.259878,
@@ -347,28 +389,6 @@
   },
   {
    "type": "article",
-   "title": "North Little Rock’s Brazalo Custom Lures expands after pro tour win - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnRDdV85QWk4M1diV0hSSEJMTFZtaV9UZnFHbW9PY3NlWFdCR2lOUlducEJ0Y1NkQVphUlZMbkI0RDEydzJJcFZ3UVBYXy1zVW9ORDZCa21BT2R3dDE1b0RCaVVDUFR5Z0hmREpvV3FiVW1aM2wwM3hDeWVyUnVQWWZtQkF5eHE1aHgyMlk1MUFGR0ZSZmtzN2g0a3I?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1798145280.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnRDdV85QWk4M1diV0hSSEJMTFZtaV9UZnFHbW9PY3NlWFdCR2lOUlducEJ0Y1NkQVphUlZMbkI0RDEydzJJcFZ3UVBYXy1zVW9ORDZCa21BT2R3dDE1b0RCaVVDUFR5Z0hmREpvV3FiVW1aM2wwM3hDeWVyUnVQWWZtQkF5eHE1aHgyMlk1MUFGR0ZSZmtzN2g0a3I?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerocksbrazalocustomluresexpandsafterprotourwinthearkansasdemocratgazet"
-   ],
-   "first_seen": 1798147001.214005,
-   "section": "major"
-  },
-  {
-   "type": "article",
    "title": "North Little Rock Crash Victim Sally Cummings Dies at 78 - Hoodline",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzhtblhuOXBGZ2pocGc5dHNaM0VWNzJUYmhaMWRwbjNhcW9LMy1HOS1aeW8tQWFSVHhHcFpUTEo3MkllQS1QcG5zclBBaER4eUtiNmo3ZXdfemNYbUxWNU5jYmdxRklQZ2owaXBQUE40Y080cXFGVWp4SDhYRU41Tkk1ZG1zbWdvcjNVWElHTF9IVGlmeWxKZ3ROZXFqMFlQNjR4S2FfTzVfWlEw?oc=5",
    "source": "Hoodline",
@@ -432,6 +452,28 @@
    ],
    "first_seen": 1798355324.422841,
    "section": "crime"
+  },
+  {
+   "type": "article",
+   "title": "Bonnie M. Jones Obituary (2026) - Little Rock, AR - A Natural State Funeral Service & Crematory - Legacy | Obituary",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUgwd0lqblJGRkZsY2RTSkR1a0thQjludndYN0ZyeUZ3dmR4SHYtaktPWUZXM0xycVZKYjNqemZMYWpxZDBPeV9FTmIzZnVGLU96STVicm56WVhZNGRUZjB2R0h6ckYxVExkbDJVd090eVpmelFNcm1COGtNbFJkdw?oc=5",
+   "source": "Legacy | Obituary",
+   "published": 1798054044.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "Legacy | Obituary",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUgwd0lqblJGRkZsY2RTSkR1a0thQjludndYN0ZyeUZ3dmR4SHYtaktPWUZXM0xycVZKYjNqemZMYWpxZDBPeV9FTmIzZnVGLU96STVicm56WVhZNGRUZjB2R0h6ckYxVExkbDJVd090eVpmelFNcm1COGtNbFJkdw?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "bonniemjonesobituary2026littlerockaranaturalstatefuneralservicecrematorylegacyob"
+   ],
+   "first_seen": 1798415304.87958,
+   "section": "obits"
   },
   {
    "type": "article",
@@ -508,62 +550,24 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
+   "num_comments": null,
    "sources": [
     {
      "source": "THV11",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZksyUTdBaVh1QnRGaTZrd1dRaU1sM0hBRmd0aFNkT2FkSWl2RlY5ZTVGcVlxUjJBN09YeWxuNUxPeU1sVlZGTk5od0JjaEZuY3hIU3k1YmZ5Y0xEaE9qek5YZzZDdm9NNDhKZ043eGxuUzg1TzVXc29nSXdfcEgxWXdsOWlfOHE3WG9RQ0xwaGhjOGpjN3R2N2QtVXJFV1lvamlwV0wyei1jSVVSLTVFTS1oX1YtQXZaQ1J4NEhUX2NFb2RNbUlfSHppWWp6Nm5oLTZ3OUpRX1lWaF9GOU1SRzhIcw?oc=5"
+    },
+    {
+     "source": "KATV",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaDVjU0ZHbWxFSTE1c3NrWGlmUXdKcWhDeHZlNWdJeWdSazU1eVl5c01tSFZTX2trYjVnZmtsR3VXVVlBVzVFbDJ1TG4yWTJNV1ZjakN2ak5rMllYTmZiRFpNSEZhZGlnLXRlT3dNVG5iTGpXSEhIa2IyMFZZWWJRa3E2MVNKcjM3VXBmd1plbzFZRDJ3dU9jUDE4QjlqWThnSFNhdnZiSXJHRTNpV0dvbjlBMk1KTHB0RVNsMFhVLV83QXN4dDNVZG43WEstbWt3dUpiVms1Q251TzZpVkNMY05obzNjcXk5dzh2RDdOQUR0R1g4SzQzNjl6Y3ZSbW10SjdORDJJaHFJMWpZZG5aTzAyaHV6aGdEUl83STMtMA?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "member_keys": [
-    "northlittlerockpolicebringholidaycheertoseniorcenterthv11"
+    "northlittlerockpolicebringholidaycheertoseniorcenterthv11",
+    "northlittlerockpolicebringholidaygiftsandcompanytonursinghomeresidentskatv"
    ],
    "first_seen": 1798278691.259878,
    "section": "crime"
-  },
-  {
-   "type": "article",
-   "title": "Little Rock, AR - National Weather Service (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16eTlkcjZ3MzRaRjUxUzZYUFhzWlBiWV85WVBEME5hd2xfRGRlODdWTjFFeGl5NUtfMEY0dWFaVGtJWmVXQkV1WjladHZCNFRDWXhjZTg0cTVVVl9RVkE?oc=5",
-   "source": "National Weather Service (.gov)",
-   "published": 1797954397.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "National Weather Service (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16eTlkcjZ3MzRaRjUxUzZYUFhzWlBiWV85WVBEME5hd2xfRGRlODdWTjFFeGl5NUtfMEY0dWFaVGtJWmVXQkV1WjladHZCNFRDWXhjZTg0cTVVVl9RVkE?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "littlerockarnationalweatherservicegov"
-   ],
-   "first_seen": 1798216337.576521,
-   "section": "major"
-  },
-  {
-   "type": "article",
-   "title": "North Little Rock man accused of living in state for 5 years without registering as sex offender - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZRdDJKMGhYdXZLQ0s1dE9VeTJwVUs4anJMcFk1cEVPRENqMjZfd0xaSW1qTFMtaDBEN0NHU3ZYUjdLRlZKeXdvaTJrN0JtQU91WDN1WWkyVndpTXRJZ2FSZWhXcUpwNU40UzZZeFhUVVd4N200QTdJMHZoSVUtM0FIclltSGZySTlWb2Z0a3dVcTR4aGpmdmJBMVlidw?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1797932040.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZRdDJKMGhYdXZLQ0s1dE9VeTJwVUs4anJMcFk1cEVPRENqMjZfd0xaSW1qTFMtaDBEN0NHU3ZYUjdLRlZKeXdvaTJrN0JtQU91WDN1WWkyVndpTXRJZ2FSZWhXcUpwNU40UzZZeFhUVVd4N200QTdJMHZoSVUtM0FIclltSGZySTlWb2Z0a3dVcTR4aGpmdmJBMVlidw?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerockmanaccusedoflivinginstatefor5yearswithoutregisteringassexoffender"
-   ],
-   "first_seen": 1798381805.316864,
-   "section": "major"
   }
  ]
 }
