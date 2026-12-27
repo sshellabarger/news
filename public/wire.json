@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:08:44.422841-06:00",
+ "updated": "2026-12-27T08:30:05.316864-06:00",
  "place": "North Little Rock, Arkansas",
  "items": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "type": "article",
-   "title": "Fayetteville police investigate stabbing that seriously injured one man - The Arkansas Democrat-Gazette",
+   "title": "Fayetteville police make arrest following stabbing that injured one man - The Arkansas Democrat-Gazette",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPenpXdHMxN0cyM2hBNHdyamE0Ni0wMTMwOW1mRmJGdHFZUl96R1N5YnFvNkt2SnQ4bkZjQWRoRUZsS0J4VVRFR2RCNmg3Mjh3WDVRMkVBb0dUUm1IQmtFVlNFZ1BEUmo3aHE5cnZGTzI4UUFqMnYzSm1WakJWaXdkMmlpOFJaRDVIbE9rcC1rNnZqUzRUcGNjR3JR?oc=5",
    "source": "The Arkansas Democrat-Gazette",
    "published": 1798326840.0,
@@ -41,9 +41,9 @@
    ],
    "source_count": 1,
    "member_keys": [
-    "fayettevillepoliceinvestigatestabbingthatseriouslyinjuredonemanthearkansasdemocr"
+    "fayettevillepolicemakearrestfollowingstabbingthatinjuredonemanthearkansasdemocra"
    ],
-   "first_seen": 1798332097.590892,
+   "first_seen": 1798381805.316864,
    "section": "crime"
   },
   {
@@ -143,6 +143,7 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
+   "num_comments": null,
    "sources": [
     {
      "source": "The Arkansas Democrat-Gazette",
@@ -151,6 +152,7 @@
    ],
    "source_count": 1,
    "member_keys": [
+    "arkansansoftheyearthearkansasdemocratgazette",
     "fundingchallengesslowworkonlittlerockparksbutseveralprojectswillbeginnextyearthe"
    ],
    "first_seen": 1798278691.259878,
@@ -158,24 +160,24 @@
   },
   {
    "type": "article",
-   "title": "Neighbors say ‘argument’ led to North Little Rock apartment complex shooting - KARK",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFVvajUxSFBSSVFaZ2F6TkE4a09xTzhTcGdFSmR5ZHhrZmQtR2gxa0dhNFlBNFRzblVVeXk3ZDhjYS1yMm1uZVp5SUdOOU9rOExqYXRHMlVhRk5NWTJSZUpvcGMwS2ZLZTBiRW9obDJZUTVzVmZhVzJYMG81dUVPTE1JRzJXd1RPUlg1bEoxcjg0QQ?oc=5",
-   "source": "KARK",
-   "published": 1798245780.0,
+   "title": "Neighbors say ‘argument’ led to North Little Rock apartment complex shooting - FOX16.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1lfUUstV0Vva0FMaDU3ajNPcEFmWE1IMW9CNi1jZnAzY3I0MV8yR0NXbE05cjZuOGFsMXBsUUJ2WjRuR2hsclFDRzdIXzJoMFdTRHF1bjR5RmctZDBhT2NhZXJBakI4UXVYNEZFdFowbDc2Zmc2d1hZTWNjQjVxM3drWEpoeUtob1FaOXp5bTlpZFHSAZgBQVVfeXFMTUdUemE0OW1nTnY1S212WDljbi1zcld4cXBtbmVJSW5CZ2hPTjREVVJwRjdTa2tUelFPWTF1ckNhLXpqTjN2NG5fVVNzYnVQd2dtMklncDN1UTlSUFFvdUg5WGNveTRyNUNBTGhoblZJTUF3OVZWa3RSaVRta0N0WFNMelRBQ1U4M3VON3NFUVR3bHg4bDhuSDU?oc=5",
+   "source": "FOX16",
+   "published": 1798244991.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
    "sources": [
     {
-     "source": "KARK",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFVvajUxSFBSSVFaZ2F6TkE4a09xTzhTcGdFSmR5ZHhrZmQtR2gxa0dhNFlBNFRzblVVeXk3ZDhjYS1yMm1uZVp5SUdOOU9rOExqYXRHMlVhRk5NWTJSZUpvcGMwS2ZLZTBiRW9obDJZUTVzVmZhVzJYMG81dUVPTE1JRzJXd1RPUlg1bEoxcjg0QQ?oc=5"
+     "source": "FOX16",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1lfUUstV0Vva0FMaDU3ajNPcEFmWE1IMW9CNi1jZnAzY3I0MV8yR0NXbE05cjZuOGFsMXBsUUJ2WjRuR2hsclFDRzdIXzJoMFdTRHF1bjR5RmctZDBhT2NhZXJBakI4UXVYNEZFdFowbDc2Zmc2d1hZTWNjQjVxM3drWEpoeUtob1FaOXp5bTlpZFHSAZgBQVVfeXFMTUdUemE0OW1nTnY1S212WDljbi1zcld4cXBtbmVJSW5CZ2hPTjREVVJwRjdTa2tUelFPWTF1ckNhLXpqTjN2NG5fVVNzYnVQd2dtMklncDN1UTlSUFFvdUg5WGNveTRyNUNBTGhoblZJTUF3OVZWa3RSaVRta0N0WFNMelRBQ1U4M3VON3NFUVR3bHg4bDhuSDU?oc=5"
     }
    ],
    "source_count": 1,
    "member_keys": [
-    "neighborssayargumentledtonorthlittlerockapartmentcomplexshootingkark"
+    "neighborssayargumentledtonorthlittlerockapartmentcomplexshootingfox16com"
    ],
-   "first_seen": 1798355324.422841,
+   "first_seen": 1798381805.316864,
    "section": "crime"
   },
   {
@@ -323,47 +325,25 @@
   },
   {
    "type": "article",
-   "title": "Monty Patel finding early success with North Little Rock - FOX16.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjNVU1ZzUUkwOU5PWUIzM3NpSGVKUXF1V1J4TVgxYlk0cDZyY2pnLWFzdHZ3b1F6SDBJWjZmalJNdlZWQXllSnVFN3pfdHNHb0lnRExkNEY4QUhhTzE0RDVRbEVPZnByRlVhOXFjVDVTRWpSLXhpTEtiOU5WWDEtUkQ3cTVqX0VQclF2TUg2SkJ1TXhWem5yNHBja9IBoAFBVV95cUxNX1g1SWFiRE1rN1JQVnZ2V3V6NkIteWF2U3gyYmtmdFNPanNJQ0pDQnBiMkE5eEFFX1hwdVBtbzBMcUhDcU83UkJGemhCRGhENEJZTEROdE1uM0wtTWxobklqRlhlWndTMTBodW5qeENtbGdxUEw5UkxNYUdONTdKX05XVUlEejR4bVViTTRGMUxzNXRISHRpMk91ZWR0bzJO?oc=5",
-   "source": "FOX16",
-   "published": 1798088651.0,
+   "title": "North Little Rock Crash Victim Sally Cummings Dies at 78 - Hoodline",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzhtblhuOXBGZ2pocGc5dHNaM0VWNzJUYmhaMWRwbjNhcW9LMy1HOS1aeW8tQWFSVHhHcFpUTEo3MkllQS1QcG5zclBBaER4eUtiNmo3ZXdfemNYbUxWNU5jYmdxRklQZ2owaXBQUE40Y080cXFGVWp4SDhYRU41Tkk1ZG1zbWdvcjNVWElHTF9IVGlmeWxKZ3ROZXFqMFlQNjR4S2FfTzVfWlEw?oc=5",
+   "source": "Hoodline",
+   "published": 1798130017.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
    "sources": [
     {
-     "source": "FOX16",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjNVU1ZzUUkwOU5PWUIzM3NpSGVKUXF1V1J4TVgxYlk0cDZyY2pnLWFzdHZ3b1F6SDBJWjZmalJNdlZWQXllSnVFN3pfdHNHb0lnRExkNEY4QUhhTzE0RDVRbEVPZnByRlVhOXFjVDVTRWpSLXhpTEtiOU5WWDEtUkQ3cTVqX0VQclF2TUg2SkJ1TXhWem5yNHBja9IBoAFBVV95cUxNX1g1SWFiRE1rN1JQVnZ2V3V6NkIteWF2U3gyYmtmdFNPanNJQ0pDQnBiMkE5eEFFX1hwdVBtbzBMcUhDcU83UkJGemhCRGhENEJZTEROdE1uM0wtTWxobklqRlhlWndTMTBodW5qeENtbGdxUEw5UkxNYUdONTdKX05XVUlEejR4bVViTTRGMUxzNXRISHRpMk91ZWR0bzJO?oc=5"
+     "source": "Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzhtblhuOXBGZ2pocGc5dHNaM0VWNzJUYmhaMWRwbjNhcW9LMy1HOS1aeW8tQWFSVHhHcFpUTEo3MkllQS1QcG5zclBBaER4eUtiNmo3ZXdfemNYbUxWNU5jYmdxRklQZ2owaXBQUE40Y080cXFGVWp4SDhYRU41Tkk1ZG1zbWdvcjNVWElHTF9IVGlmeWxKZ3ROZXFqMFlQNjR4S2FfTzVfWlEw?oc=5"
     }
    ],
    "source_count": 1,
    "member_keys": [
-    "montypatelfindingearlysuccesswithnorthlittlerockfox16com"
+    "northlittlerockcrashvictimsallycummingsdiesat78hoodline"
    ],
-   "first_seen": 1798278691.259878,
-   "section": "major"
-  },
-  {
-   "type": "article",
-   "title": "Little Rock officer files appeal in court of his suspension, demotion - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWhDQWhhMVVERWFVZENNVThjSEZ3dERYTDZVQ244a0IxM3R4NGcyRnZVTkhBWHhvZVMwcS15eGJFaHp0OVhWR241QzEtZ0J6WFI5OS1wTV94MGlRZ2MzclBKYnFKSEhMYnR5TlJqcGZhVmF4TTJOWFh1RWY3RVZ4SnpqRkdrOFQ4bTYyWFZkMnc3c3F6UmFQV0JOaE9aUQ?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1798082760.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWhDQWhhMVVERWFVZENNVThjSEZ3dERYTDZVQ244a0IxM3R4NGcyRnZVTkhBWHhvZVMwcS15eGJFaHp0OVhWR241QzEtZ0J6WFI5OS1wTV94MGlRZ2MzclBKYnFKSEhMYnR5TlJqcGZhVmF4TTJOWFh1RWY3RVZ4SnpqRkdrOFQ4bTYyWFZkMnc3c3F6UmFQV0JOaE9aUQ?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "littlerockofficerfilesappealincourtofhissuspensiondemotionthearkansasdemocratgaz"
-   ],
-   "first_seen": 1798097027.033947,
-   "section": "major"
+   "first_seen": 1798381805.316864,
+   "section": "crime"
   },
   {
    "type": "article",
@@ -386,50 +366,6 @@
    ],
    "first_seen": 1798097027.033947,
    "section": "major"
-  },
-  {
-   "type": "article",
-   "title": "Sherwood police arrest hit-and-run suspect - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTh6QUJlMDBOa0RyRTI4VGRKU1RMQkxsWHI1bjBQeHlqQWxPZDhGNlU4Ny02c0tNUHpLdWh1Z291T3poM2JUUFRZOXNLRGxRS2RsNVZQUjF5OF9zRlV0RkVyMExwZm1xbVRwWFRrQlFmb2tjWW1mV2ltbVBCTHhRRDJmTlRPVWVxVkYzTFJ3QkdOaUdMcGc?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1798073400.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTh6QUJlMDBOa0RyRTI4VGRKU1RMQkxsWHI1bjBQeHlqQWxPZDhGNlU4Ny02c0tNUHpLdWh1Z291T3poM2JUUFRZOXNLRGxRS2RsNVZQUjF5OF9zRlV0RkVyMExwZm1xbVRwWFRrQlFmb2tjWW1mV2ltbVBCTHhRRDJmTlRPVWVxVkYzTFJ3QkdOaUdMcGc?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "sherwoodpolicearresthitandrunsuspectthearkansasdemocratgazette"
-   ],
-   "first_seen": 1798301960.602294,
-   "section": "crime"
-  },
-  {
-   "type": "article",
-   "title": "North Little Rock daughters want to see driver held responsible after mother dies following November crash - KARK",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcnVHUGlTd1IzN2paWnlKT0RWODdnQWEwM3IzcUsxUEs2T0JvMjNJZnF4YUdCTGFfZDQ2by1jelZ5SHc4alRObmR5TkVaNUVpX2w5eWtmSVBscGczb0Qza0Q3dy0yckdUQ2VaT21DSUROQ2w1V0tHME90ZmkyUXR5X2s3aTZYZ1hXd2RkeVBjWDNwSFpnWWNWVGNnSEdmUmU0S28zeUNlcXZCaVppQVVQQ0VkSXNYU0NZVmJPOWFOOTZRT0dEdzM1RjlrMzlaV2xfQnY1dTU3Z3NqOVRx?oc=5",
-   "source": "KARK",
-   "published": 1798070848.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "KARK",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcnVHUGlTd1IzN2paWnlKT0RWODdnQWEwM3IzcUsxUEs2T0JvMjNJZnF4YUdCTGFfZDQ2by1jelZ5SHc4alRObmR5TkVaNUVpX2w5eWtmSVBscGczb0Qza0Q3dy0yckdUQ2VaT21DSUROQ2w1V0tHME90ZmkyUXR5X2s3aTZYZ1hXd2RkeVBjWDNwSFpnWWNWVGNnSEdmUmU0S28zeUNlcXZCaVppQVVQQ0VkSXNYU0NZVmJPOWFOOTZRT0dEdzM1RjlrMzlaV2xfQnY1dTU3Z3NqOVRx?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "northlittlerockdaughterswanttoseedriverheldresponsibleaftermotherdiesfollowingno"
-   ],
-   "first_seen": 1798278691.259878,
-   "section": "crime"
   },
   {
    "type": "article",
@@ -521,28 +457,6 @@
   },
   {
    "type": "article",
-   "title": "Little Rock School District seeks community’s help to design the district - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXNsSzBzRVE0OWJvcVg0aGFNaXB6MXJsWEx5X1VpRFRhMnpBXzVVYjhNRWJaZnQ3VDctX2toemVxNngwQUpwMDNPUXB6TTlPQVJsZ2F5S2tqTkQ2V2dtcm9MRjlIelY3WFVlYUZBeWxXVjNkTVV5bXQ2QmZFVEU3STJTWDB2UWduMWNoT3NuVXpJMmtqdDc4Rmc5Z3NNNFU?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1797984000.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXNsSzBzRVE0OWJvcVg0aGFNaXB6MXJsWEx5X1VpRFRhMnpBXzVVYjhNRWJaZnQ3VDctX2toemVxNngwQUpwMDNPUXB6TTlPQVJsZ2F5S2tqTkQ2V2dtcm9MRjlIelY3WFVlYUZBeWxXVjNkTVV5bXQ2QmZFVEU3STJTWDB2UWduMWNoT3NuVXpJMmtqdDc4Rmc5Z3NNNFU?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "littlerockschooldistrictseekscommunityshelptodesignthedistrictthearkansasdemocra"
-   ],
-   "first_seen": 1798278691.259878,
-   "section": "major"
-  },
-  {
-   "type": "article",
    "title": "North Little Rock Police bring holiday cheer to senior center - THV11",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZksyUTdBaVh1QnRGaTZrd1dRaU1sM0hBRmd0aFNkT2FkSWl2RlY5ZTVGcVlxUjJBN09YeWxuNUxPeU1sVlZGTk5od0JjaEZuY3hIU3k1YmZ5Y0xEaE9qek5YZzZDdm9NNDhKZ043eGxuUzg1TzVXc29nSXdfcEgxWXdsOWlfOHE3WG9RQ0xwaGhjOGpjN3R2N2QtVXJFV1lvamlwV0wyei1jSVVSLTVFTS1oX1YtQXZaQ1J4NEhUX2NFb2RNbUlfSHppWWp6Nm5oLTZ3OUpRX1lWaF9GOU1SRzhIcw?oc=5",
    "source": "THV11",
@@ -583,6 +497,72 @@
     "littlerockarnationalweatherservicegov"
    ],
    "first_seen": 1798216337.576521,
+   "section": "major"
+  },
+  {
+   "type": "article",
+   "title": "North Little Rock man accused of living in state for 5 years without registering as sex offender - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZRdDJKMGhYdXZLQ0s1dE9VeTJwVUs4anJMcFk1cEVPRENqMjZfd0xaSW1qTFMtaDBEN0NHU3ZYUjdLRlZKeXdvaTJrN0JtQU91WDN1WWkyVndpTXRJZ2FSZWhXcUpwNU40UzZZeFhUVVd4N200QTdJMHZoSVUtM0FIclltSGZySTlWb2Z0a3dVcTR4aGpmdmJBMVlidw?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797932040.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZRdDJKMGhYdXZLQ0s1dE9VeTJwVUs4anJMcFk1cEVPRENqMjZfd0xaSW1qTFMtaDBEN0NHU3ZYUjdLRlZKeXdvaTJrN0JtQU91WDN1WWkyVndpTXRJZ2FSZWhXcUpwNU40UzZZeFhUVVd4N200QTdJMHZoSVUtM0FIclltSGZySTlWb2Z0a3dVcTR4aGpmdmJBMVlidw?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "northlittlerockmanaccusedoflivinginstatefor5yearswithoutregisteringassexoffender"
+   ],
+   "first_seen": 1798381805.316864,
+   "section": "major"
+  },
+  {
+   "type": "article",
+   "title": "Kenny Da'juan Taylor Obituary (2026) - North Little Rock, AR - Premier Funeral Home - Little Rock - Legacy | Obituary",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejVHRklSM2JiQU56NTFEbEZtS3VvMi02dTVnSFpjcktyYTJ2Zy1uY1RQWHhLRzVlRDBDempvYlM4bjVTMDdQd3cyRzhPckRzTGtDWE1sbjBKY202MkRlZEhtZVhJWWh1SDBmYzhYYnQ5S0lvS05ScjRMZ0xvZ05uRQ?oc=5",
+   "source": "Legacy | Obituary",
+   "published": 1797914532.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "Legacy | Obituary",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejVHRklSM2JiQU56NTFEbEZtS3VvMi02dTVnSFpjcktyYTJ2Zy1uY1RQWHhLRzVlRDBDempvYlM4bjVTMDdQd3cyRzhPckRzTGtDWE1sbjBKY202MkRlZEhtZVhJWWh1SDBmYzhYYnQ5S0lvS05ScjRMZ0xvZ05uRQ?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "kennydajuantaylorobituary2026northlittlerockarpremierfuneralhomelittlerocklegacy"
+   ],
+   "first_seen": 1798381805.316864,
+   "section": "obits"
+  },
+  {
+   "type": "article",
+   "title": "Little Rock man dies of wounds suffered in dog mauling two days prior - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVBfazg3WG1tcTlINEM2U29Ub3lDU09ZSElQeVBMcWdyTDl6ZlRBNzNLOS1JNE5DcjZHaUpKUVhOMVJ3Ry1iQXJyS1VnaDVhc1BwTGVxeFF1bUd1dUxmNTlsYkR2VEZtX1Z0LTlsY1FyU2ZiVDRyNGFIZzVMZFctYjRtLTVGbXVGV3NPbkJ2RlJMNExVRkV4RF9TWQ?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1797909720.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVBfazg3WG1tcTlINEM2U29Ub3lDU09ZSElQeVBMcWdyTDl6ZlRBNzNLOS1JNE5DcjZHaUpKUVhOMVJ3Ry1iQXJyS1VnaDVhc1BwTGVxeFF1bUd1dUxmNTlsYkR2VEZtX1Z0LTlsY1FyU2ZiVDRyNGFIZzVMZFctYjRtLTVGbXVGV3NPbkJ2RlJMNExVRkV4RF9TWQ?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "littlerockmandiesofwoundssufferedindogmaulingtwodayspriorthearkansasdemocratgaze"
+   ],
+   "first_seen": 1798381805.316864,
    "section": "major"
   }
  ]
