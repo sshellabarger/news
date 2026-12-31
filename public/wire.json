@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-31T04:46:33.173793-06:00",
+ "updated": "2026-12-31T12:41:11.736523-06:00",
  "place": "North Little Rock, Arkansas",
  "items": [
+  {
+   "type": "article",
+   "title": "Firefighters battle house fire in North Little Rock, no injuries reported - KARK",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdLNHkzTWxfeUZNSU41eUZzc2hRYk51VWJnYjFSOVROOHJmX3NxUDZqTk04R3lkSmRNckFjU2lvN3FZeHlFWDNESzBGSHBuUjVTU3dTRVVtUm00ckdzTGQybXN0X044M1k0TVdoYXlYeGVsTlpmU0ZGQjVoR25faUdTZTh6cVJ1ZmlSdXRlejdFUHBJTlI0NHdGam1QeDBLVW5HeEpsaXE4NnhQMDIw?oc=5",
+   "source": "KARK",
+   "published": 1798732874.0,
+   "snippet": "",
+   "discussion_url": "",
+   "comments": [],
+   "sources": [
+    {
+     "source": "KARK",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdLNHkzTWxfeUZNSU41eUZzc2hRYk51VWJnYjFSOVROOHJmX3NxUDZqTk04R3lkSmRNckFjU2lvN3FZeHlFWDNESzBGSHBuUjVTU3dTRVVtUm00ckdzTGQybXN0X044M1k0TVdoYXlYeGVsTlpmU0ZGQjVoR25faUdTZTh6cVJ1ZmlSdXRlejdFUHBJTlI0NHdGam1QeDBLVW5HeEpsaXE4NnhQMDIw?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "firefightersbattlehousefireinnorthlittlerocknoinjuriesreportedkark"
+   ],
+   "first_seen": 1798742471.736523,
+   "section": "major"
+  },
   {
    "type": "article",
    "title": "North Little Rock firefighters battle blaze at hotel - DailyDispatch.com",
@@ -61,14 +83,20 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
+   "num_comments": null,
    "sources": [
     {
      "source": "KARK",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDdtWWZqdEtfcEZvdVQyNFVsclNEdHpNckJvb25RUFVXa2E3bzg4X1BQbjRfOGs3bUE5QlBLV3c4Tk1WTnl2VTQtQ3BFVEdfenkzQjJBMXh0VXQxNDNjOURPVUg1MjVTeGlSeXdmS3NKaGFmZlZVXzlYazVIVUVPYmZjVk9vQXVVZW8wYW9zMkNXSXFyRFpQU3dxb3RtVEFrYnJYV1NDNEVBTk94RlltZlZxdS0?oc=5"
+    },
+    {
+     "source": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXhMOUZWclN0R0s4Sk0zb0x4Njc1N2x0SU0ydlU5QU5sQ1FLVnpnYVAwRVVqSjE2dzJQa3lCcnZyVmxBMXVzMWRGVlZjenAxaEVkUU1MN19FdzdVMklMUUt0NmkzcjZEVFFwdkJmZ3BNeVNDUzI5TE5XVlQ2aHB5RkZOTGhOdw?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "member_keys": [
+    "northlittlerockpolicedepartmentreceivehistoricraisetostartnewyearaolcom",
     "northlittlerockpolicedepartmentreceivehistoricraisetostartnewyearkark"
    ],
    "first_seen": 1798684687.964285,
@@ -98,27 +126,21 @@
   },
   {
    "type": "article",
-   "title": "Woman faces arson charge in North Little Rock hotel fire - Northwest Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdi1QdWdsWHZtX1hockg2VXRCdlBIdFFORTVGQ0t5Z01MMmVseS1fUTBlSFdvMENvOWNDdkhDWTFKMnh3ZmozVkxzV05ybDFJR29wYTlFbC1mZTlHMWZ4WlZZNEtodDdDclZHX0ZjNkNFSTRzVlpFUjBQLXE2YnFlYy1nSEJvYUZoR1Z6UHFKbG5YSzA?oc=5",
-   "source": "Northwest Arkansas Democrat-Gazette",
+   "title": "Woman faces arson charge in North Little Rock hotel fire - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZ3OEdxTFBKVVhJQTRyMlUybjlJc0JieW9rb3hscjhvUHcyRDh5TnNYSThselQzV1c3VkNodFVzT2ZESHY4LW9YWVd5djVDQVNPRXZaMkRkeERteUJuTmZyS2lGcDRxQ0dEY2NMZ2xOc0hFUGVsdGhkTElNQkpfNXc5eHNGcjQyUVV1VE5WX25MM2dpMHRzNld3?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
    "published": 1798672320.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
-   "num_comments": null,
    "sources": [
-    {
-     "source": "Northwest Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdi1QdWdsWHZtX1hockg2VXRCdlBIdFFORTVGQ0t5Z01MMmVseS1fUTBlSFdvMENvOWNDdkhDWTFKMnh3ZmozVkxzV05ybDFJR29wYTlFbC1mZTlHMWZ4WlZZNEtodDdDclZHX0ZjNkNFSTRzVlpFUjBQLXE2YnFlYy1nSEJvYUZoR1Z6UHFKbG5YSzA?oc=5"
-    },
     {
      "source": "The Arkansas Democrat-Gazette",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZ3OEdxTFBKVVhJQTRyMlUybjlJc0JieW9rb3hscjhvUHcyRDh5TnNYSThselQzV1c3VkNodFVzT2ZESHY4LW9YWVd5djVDQVNPRXZaMkRkeERteUJuTmZyS2lGcDRxQ0dEY2NMZ2xOc0hFUGVsdGhkTElNQkpfNXc5eHNGcjQyUVV1VE5WX25MM2dpMHRzNld3?oc=5"
     }
    ],
-   "source_count": 2,
+   "source_count": 1,
    "member_keys": [
-    "womanfacesarsonchargeinnorthlittlerockhotelfirenorthwestarkansasdemocratgazette",
     "womanfacesarsonchargeinnorthlittlerockhotelfirethearkansasdemocratgazette"
    ],
    "first_seen": 1798673021.545151,
@@ -345,15 +367,10 @@
     {
      "source": "WXLV",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDVDRHdHZno5cDJxV2hOYTdJUTJTNlNlSDhGLTZJNFVUOGJaUWdlR0xpdUZhTjI3cTFKQ2ZGVllMdUFlVlhPRUpxeEU1R3ZFNVp5bkRHcmxtZGdOUXhNUXE5M0ZUMTV1RXBtOHNFb3NXcWZTczNRejFEd3Y3S0I5aldodW5Sb2tvV1JLbGRScTFrTkFSdWpoNTByZFc3QUZCaVRya2lMMUZOeWpFT2t2bEpoYw?oc=5"
-    },
-    {
-     "source": "WWMT",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHJzNmE1bGNQUUdzekRZSnEzSjFPRld5MWptWXpycU5rT19oUFZScTZTdjJPc0ZmUkN5Y29kZXR6VU5MbE41RS1rRDQ3b2FBeXNtOWE3UzlRU0NTVXlvZDFjZFp1ODBrTDhlU2QxX2RFeW5rTUQ2MFB3VlpIbG9zbnNQMjVkT0R3UzR6RGJ1bnZuV0ZldXpocGNLYUZjSExQbHlIYU9BYjExVWhMMHdCaE9R?oc=5"
     }
    ],
-   "source_count": 4,
+   "source_count": 3,
    "member_keys": [
-    "arkansasmomfindssignsstrangerhadbeenlivinginbasementbelowsonsroomwwmt",
     "arkansasmomfindssignsstrangerhadbeenlivinginbasementbelowsonsroomwxlv",
     "familydiscoverspersonlivinginherbasementabc7losangeles",
     "northlittlerockarkansasmotherfindspersonlivinginbasementbelowsonsroomabc7chicago"
@@ -392,6 +409,7 @@
    "snippet": "",
    "discussion_url": "",
    "comments": [],
+   "num_comments": null,
    "sources": [
     {
      "source": "MaxPreps",
@@ -400,32 +418,11 @@
    ],
    "source_count": 1,
    "member_keys": [
+    "braswellgirlsvarsitybasketballvsnorthlittlerockmaxpreps",
     "southgrandprairiegirlsvarsitybasketballvsnorthlittlerockmaxpreps"
    ],
    "first_seen": 1798567016.118798,
    "section": "sports"
-  },
-  {
-   "type": "article",
-   "title": "Prank call results in large police presence at hotel on ASU campus in Jonesboro - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19RQnI2Ujdfa0ZxWnROWkNBTk5wVnQzLWZCRFpBdnl3ZmJwOUxtVVAtWE1YMjBNYUxFRVlmVExVRlBwci1tOXl4bFYxRnh5WW56SUlESnk5S1ltdVhUVFdwR05QZWhDb1p2QlA0UG1uUm5vY080a0h3VTd3UVY4X2thVXcwb1VhZmxGaXJxMGM0aDZ0LWRxNkxuMA?oc=5",
-   "source": "The Arkansas Democrat-Gazette",
-   "published": 1798590780.0,
-   "snippet": "",
-   "discussion_url": "",
-   "comments": [],
-   "sources": [
-    {
-     "source": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19RQnI2Ujdfa0ZxWnROWkNBTk5wVnQzLWZCRFpBdnl3ZmJwOUxtVVAtWE1YMjBNYUxFRVlmVExVRlBwci1tOXl4bFYxRnh5WW56SUlESnk5S1ltdVhUVFdwR05QZWhDb1p2QlA0UG1uUm5vY080a0h3VTd3UVY4X2thVXcwb1VhZmxGaXJxMGM0aDZ0LWRxNkxuMA?oc=5"
-    }
-   ],
-   "source_count": 1,
-   "member_keys": [
-    "prankcallresultsinlargepolicepresenceathotelonasucampusinjonesborothearkansasdem"
-   ],
-   "first_seen": 1798611248.5965,
-   "section": "crime"
   },
   {
    "type": "article",
@@ -451,24 +448,24 @@
   },
   {
    "type": "article",
-   "title": "North Little Rock woman shares story after being hit by car at senior living complex - KARK",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmM2VFdXSjNtbXhxU3BESWxmSzBKWkFaTkJnUVNBUTg4SWl1RnJDMmt3cnB3QWdnVXRqQU1CTVV0QXc0c2VmYk5yWGdLTnBteFlXSnNNRGllZXBqS1FVZG52OV9KSS1MMkJaTWFDN2NYMnV3TTdzWEpoTjJBRHNCenZqcGx6RFBnbFQ3MDNrUW5mZkJYRzJaTDd5ZlJUZFVGOU1pUkdVZjU0THdDNTlVZ1lUY0dtSU9yVDlXZDVUZw?oc=5",
-   "source": "KARK",
-   "published": 1798585667.0,
+   "title": "North Little Rock’s Dogtown Balloons assists parties, brands - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOazFDdVhEZXVZNkF4X1hzYm9TZzJzaGx4UHE3VlVnNmhXejFuNGgxQV9LRUpEWkRTOVVSZDNZcmk3bC1qS2FnU3RSTEF1T3JWamJtTF9fQ1hVc3NaY0VSellueDNJTWtUemlYWFNmZVBLZElsWkxGQ3NkVjVvaU56Q05YLVhlRENzN3FUOWJHc180Sk5SZ3g4?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "published": 1798583700.0,
    "snippet": "",
    "discussion_url": "",
    "comments": [],
    "sources": [
     {
-     "source": "KARK",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmM2VFdXSjNtbXhxU3BESWxmSzBKWkFaTkJnUVNBUTg4SWl1RnJDMmt3cnB3QWdnVXRqQU1CTVV0QXc0c2VmYk5yWGdLTnBteFlXSnNNRGllZXBqS1FVZG52OV9KSS1MMkJaTWFDN2NYMnV3TTdzWEpoTjJBRHNCenZqcGx6RFBnbFQ3MDNrUW5mZkJYRzJaTDd5ZlJUZFVGOU1pUkdVZjU0THdDNTlVZ1lUY0dtSU9yVDlXZDVUZw?oc=5"
+     "source": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOazFDdVhEZXVZNkF4X1hzYm9TZzJzaGx4UHE3VlVnNmhXejFuNGgxQV9LRUpEWkRTOVVSZDNZcmk3bC1qS2FnU3RSTEF1T3JWamJtTF9fQ1hVc3NaY0VSellueDNJTWtUemlYWFNmZVBLZElsWkxGQ3NkVjVvaU56Q05YLVhlRENzN3FUOWJHc180Sk5SZ3g4?oc=5"
     }
    ],
    "source_count": 1,
    "member_keys": [
-    "northlittlerockwomansharesstoryafterbeinghitbycaratseniorlivingcomplexkark"
+    "northlittlerocksdogtownballoonsassistspartiesbrandsthearkansasdemocratgazette"
    ],
-   "first_seen": 1798673021.545151,
+   "first_seen": 1798742471.736523,
    "section": "major"
   }
  ]

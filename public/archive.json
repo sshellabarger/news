@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T04:46:33.173793-06:00",
+ "updated": "2026-12-31T12:41:11.736523-06:00",
  "items": [
+  {
+   "type": "article",
+   "title": "Firefighters battle house fire in North Little Rock, no injuries reported - KARK",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdLNHkzTWxfeUZNSU41eUZzc2hRYk51VWJnYjFSOVROOHJmX3NxUDZqTk04R3lkSmRNckFjU2lvN3FZeHlFWDNESzBGSHBuUjVTU3dTRVVtUm00ckdzTGQybXN0X044M1k0TVdoYXlYeGVsTlpmU0ZGQjVoR25faUdTZTh6cVJ1ZmlSdXRlejdFUHBJTlI0NHdGam1QeDBLVW5HeEpsaXE4NnhQMDIw?oc=5",
+   "source": "KARK",
+   "published": 1798732874.0,
+   "first_seen": 1798742471.736523,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "KARK",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdLNHkzTWxfeUZNSU41eUZzc2hRYk51VWJnYjFSOVROOHJmX3NxUDZqTk04R3lkSmRNckFjU2lvN3FZeHlFWDNESzBGSHBuUjVTU3dTRVVtUm00ckdzTGQybXN0X044M1k0TVdoYXlYeGVsTlpmU0ZGQjVoR25faUdTZTh6cVJ1ZmlSdXRlejdFUHBJTlI0NHdGam1QeDBLVW5HeEpsaXE4NnhQMDIw?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "firefightersbattlehousefireinnorthlittlerocknoinjuriesreportedkark"
+   ]
+  },
   {
    "type": "article",
    "title": "North Little Rock firefighters battle blaze at hotel - DailyDispatch.com",
@@ -65,10 +87,15 @@
     {
      "source": "KARK",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDdtWWZqdEtfcEZvdVQyNFVsclNEdHpNckJvb25RUFVXa2E3bzg4X1BQbjRfOGs3bUE5QlBLV3c4Tk1WTnl2VTQtQ3BFVEdfenkzQjJBMXh0VXQxNDNjOURPVUg1MjVTeGlSeXdmS3NKaGFmZlZVXzlYazVIVUVPYmZjVk9vQXVVZW8wYW9zMkNXSXFyRFpQU3dxb3RtVEFrYnJYV1NDNEVBTk94RlltZlZxdS0?oc=5"
+    },
+    {
+     "source": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXhMOUZWclN0R0s4Sk0zb0x4Njc1N2x0SU0ydlU5QU5sQ1FLVnpnYVAwRVVqSjE2dzJQa3lCcnZyVmxBMXVzMWRGVlZjenAxaEVkUU1MN19FdzdVMklMUUt0NmkzcjZEVFFwdkJmZ3BNeVNDUzI5TE5XVlQ2aHB5RkZOTGhOdw?oc=5"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "member_keys": [
+    "northlittlerockpolicedepartmentreceivehistoricraisetostartnewyearaolcom",
     "northlittlerockpolicedepartmentreceivehistoricraisetostartnewyearkark"
    ]
   },
@@ -96,9 +123,9 @@
   },
   {
    "type": "article",
-   "title": "Woman faces arson charge in North Little Rock hotel fire - Northwest Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdi1QdWdsWHZtX1hockg2VXRCdlBIdFFORTVGQ0t5Z01MMmVseS1fUTBlSFdvMENvOWNDdkhDWTFKMnh3ZmozVkxzV05ybDFJR29wYTlFbC1mZTlHMWZ4WlZZNEtodDdDclZHX0ZjNkNFSTRzVlpFUjBQLXE2YnFlYy1nSEJvYUZoR1Z6UHFKbG5YSzA?oc=5",
-   "source": "Northwest Arkansas Democrat-Gazette",
+   "title": "Woman faces arson charge in North Little Rock hotel fire - The Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZ3OEdxTFBKVVhJQTRyMlUybjlJc0JieW9rb3hscjhvUHcyRDh5TnNYSThselQzV1c3VkNodFVzT2ZESHY4LW9YWVd5djVDQVNPRXZaMkRkeERteUJuTmZyS2lGcDRxQ0dEY2NMZ2xOc0hFUGVsdGhkTElNQkpfNXc5eHNGcjQyUVV1VE5WX25MM2dpMHRzNld3?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
    "published": 1798672320.0,
    "first_seen": 1798673021.545151,
    "section": "major",
@@ -107,17 +134,12 @@
    "num_comments": null,
    "sources": [
     {
-     "source": "Northwest Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdi1QdWdsWHZtX1hockg2VXRCdlBIdFFORTVGQ0t5Z01MMmVseS1fUTBlSFdvMENvOWNDdkhDWTFKMnh3ZmozVkxzV05ybDFJR29wYTlFbC1mZTlHMWZ4WlZZNEtodDdDclZHX0ZjNkNFSTRzVlpFUjBQLXE2YnFlYy1nSEJvYUZoR1Z6UHFKbG5YSzA?oc=5"
-    },
-    {
      "source": "The Arkansas Democrat-Gazette",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZ3OEdxTFBKVVhJQTRyMlUybjlJc0JieW9rb3hscjhvUHcyRDh5TnNYSThselQzV1c3VkNodFVzT2ZESHY4LW9YWVd5djVDQVNPRXZaMkRkeERteUJuTmZyS2lGcDRxQ0dEY2NMZ2xOc0hFUGVsdGhkTElNQkpfNXc5eHNGcjQyUVV1VE5WX25MM2dpMHRzNld3?oc=5"
     }
    ],
-   "source_count": 2,
+   "source_count": 1,
    "member_keys": [
-    "womanfacesarsonchargeinnorthlittlerockhotelfirenorthwestarkansasdemocratgazette",
     "womanfacesarsonchargeinnorthlittlerockhotelfirethearkansasdemocratgazette"
    ]
   },
@@ -411,15 +433,10 @@
     {
      "source": "WXLV",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDVDRHdHZno5cDJxV2hOYTdJUTJTNlNlSDhGLTZJNFVUOGJaUWdlR0xpdUZhTjI3cTFKQ2ZGVllMdUFlVlhPRUpxeEU1R3ZFNVp5bkRHcmxtZGdOUXhNUXE5M0ZUMTV1RXBtOHNFb3NXcWZTczNRejFEd3Y3S0I5aldodW5Sb2tvV1JLbGRScTFrTkFSdWpoNTByZFc3QUZCaVRya2lMMUZOeWpFT2t2bEpoYw?oc=5"
-    },
-    {
-     "source": "WWMT",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHJzNmE1bGNQUUdzekRZSnEzSjFPRld5MWptWXpycU5rT19oUFZScTZTdjJPc0ZmUkN5Y29kZXR6VU5MbE41RS1rRDQ3b2FBeXNtOWE3UzlRU0NTVXlvZDFjZFp1ODBrTDhlU2QxX2RFeW5rTUQ2MFB3VlpIbG9zbnNQMjVkT0R3UzR6RGJ1bnZuV0ZldXpocGNLYUZjSExQbHlIYU9BYjExVWhMMHdCaE9R?oc=5"
     }
    ],
-   "source_count": 4,
+   "source_count": 3,
    "member_keys": [
-    "arkansasmomfindssignsstrangerhadbeenlivinginbasementbelowsonsroomwwmt",
     "arkansasmomfindssignsstrangerhadbeenlivinginbasementbelowsonsroomwxlv",
     "familydiscoverspersonlivinginherbasementabc7losangeles",
     "northlittlerockarkansasmotherfindspersonlivinginbasementbelowsonsroomabc7chicago"
@@ -520,6 +537,7 @@
    ],
    "source_count": 1,
    "member_keys": [
+    "braswellgirlsvarsitybasketballvsnorthlittlerockmaxpreps",
     "southgrandprairiegirlsvarsitybasketballvsnorthlittlerockmaxpreps"
    ]
   },
