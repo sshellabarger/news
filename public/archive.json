@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T21:26:36.732383-06:00",
+ "updated": "2027-01-02T05:25:42.953894-06:00",
  "items": [
+  {
+   "type": "article",
+   "title": "$1 and $2 Warehouse Book Sale in North Little Rock - Arkansas Radio",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2FtclZ5UWswRzlNV3lOckxIbXlQU21UVERUcWlOakpfU0w5OGgtMGxUQmxTR19WY20tOFA4ZFdGNmNpbkNfQk1vY0xuWEhGcDRIdVd5WUlOWVZwLXpZa2Ftb3FuNG5YOEZnYTFiNHYtMDg1SU14elNMa0MzZnQ3WnFQdzhNVlg5V0pB?oc=5",
+   "source": "Arkansas Radio",
+   "published": 1798867398.0,
+   "first_seen": 1798889142.953894,
+   "section": "major",
+   "snippet": "",
+   "discussion_url": "",
+   "num_comments": null,
+   "sources": [
+    {
+     "source": "Arkansas Radio",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2FtclZ5UWswRzlNV3lOckxIbXlQU21UVERUcWlOakpfU0w5OGgtMGxUQmxTR19WY20tOFA4ZFdGNmNpbkNfQk1vY0xuWEhGcDRIdVd5WUlOWVZwLXpZa2Ftb3FuNG5YOEZnYTFiNHYtMDg1SU14elNMa0MzZnQ3WnFQdzhNVlg5V0pB?oc=5"
+    }
+   ],
+   "source_count": 1,
+   "member_keys": [
+    "1and2warehousebooksaleinnorthlittlerockarkansasradio"
+   ]
+  },
   {
    "type": "article",
    "title": "Pulaski County’s annual homicide tally lowest since 2013 - The Arkansas Democrat-Gazette",
@@ -42,6 +64,7 @@
    ],
    "source_count": 1,
    "member_keys": [
+    "atleast1personkilledothersseriouslyinjuredinhitandrunoni430inlittlerockthearkans",
     "motoristinjuredbygunfireoninterstate430inlittlerockthearkansasdemocratgazette"
    ]
   },
@@ -443,10 +466,10 @@
   },
   {
    "type": "article",
-   "title": "North Little Rock police officers to receive milestone pay raises in 2027, 2028 - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVFheWQxTWJ4TDRhbTB5VjFYbW1MTkhoc1BLVVhEQnI3VjFtLWpmTmdfRmR1alBVZWNuc0J5dnc2UngzeEs4RENvXzRyam9RYWVIc1Zpa2FrYXZzQmp1eDZpTVAyVXktSGx4S3Q1TlllWEctdVhjTDN2Q0k1Ri1WUEZhNGxKaWlSYXc?oc=5",
-   "source": "Yahoo",
-   "published": 1798673847.0,
+   "title": "North Little Rock police officers to receive milestone pay raises in 2027, 2028 - THV11",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzVCZWF3UXY1TlBISVZISC1zNHF4cEhoekljN3dWUVpDR1FzcDZBSi1BeXQwMkdfT294c0NoaDRnNnRnVGJhZ0RETlZJMXhoX1lDa3ZoWUhObnR3eU9YQmpNZHFxdTlvM2E2MkV1alFmNEpSdTVIMjF2bkpOQTRoNFJoRW5qUHJETVJ2eG1melRIZXdZUTc2V3V0WjBvbnNVbXB1QmRvc1RHY09naWJiTUNXRFg1NFJvelkwVjRzdUZEYjhaSXMybGE0alRoVHNhMi1OQk9hd09VMHBt?oc=5",
+   "source": "THV11",
+   "published": 1798674103.0,
    "first_seen": 1798684687.964285,
    "section": "crime",
    "snippet": "",
@@ -454,18 +477,13 @@
    "num_comments": null,
    "sources": [
     {
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVFheWQxTWJ4TDRhbTB5VjFYbW1MTkhoc1BLVVhEQnI3VjFtLWpmTmdfRmR1alBVZWNuc0J5dnc2UngzeEs4RENvXzRyam9RYWVIc1Zpa2FrYXZzQmp1eDZpTVAyVXktSGx4S3Q1TlllWEctdVhjTDN2Q0k1Ri1WUEZhNGxKaWlSYXc?oc=5"
-    },
-    {
      "source": "THV11",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzVCZWF3UXY1TlBISVZISC1zNHF4cEhoekljN3dWUVpDR1FzcDZBSi1BeXQwMkdfT294c0NoaDRnNnRnVGJhZ0RETlZJMXhoX1lDa3ZoWUhObnR3eU9YQmpNZHFxdTlvM2E2MkV1alFmNEpSdTVIMjF2bkpOQTRoNFJoRW5qUHJETVJ2eG1melRIZXdZUTc2V3V0WjBvbnNVbXB1QmRvc1RHY09naWJiTUNXRFg1NFJvelkwVjRzdUZEYjhaSXMybGE0alRoVHNhMi1OQk9hd09VMHBt?oc=5"
     }
    ],
-   "source_count": 2,
+   "source_count": 1,
    "member_keys": [
-    "northlittlerockpoliceofficerstoreceivemilestonepayraisesin20272028thv11",
-    "northlittlerockpoliceofficerstoreceivemilestonepayraisesin20272028yahoo"
+    "northlittlerockpoliceofficerstoreceivemilestonepayraisesin20272028thv11"
    ]
   },
   {
